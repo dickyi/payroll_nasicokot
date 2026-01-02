@@ -1,0 +1,333 @@
+/**
+ * Kehadiran Add Page Styles
+ * Path: assets/css/custom/kehadiran/add.css
+ * Version: 2.0
+ */
+
+/* =============================================
+   SELECT2 STYLING
+   ============================================= */
+.select2-container--bootstrap4 .select2-selection--single {
+    height: calc(1.5em + 0.75rem + 2px) !important;
+}
+
+.select2-container {
+    width: 100% !important;
+}
+
+/* =============================================
+   INFO PANEL
+   ============================================= */
+#infoKaryawan {
+    border-left: 4px solid #17a2b8;
+}
+
+#infoKaryawan .card-body {
+    padding: 0.75rem;
+}
+
+#infoKaryawan .font-weight-bold {
+    font-size: 0.95rem;
+}
+
+/* =============================================
+   SECTION KERJA STYLING
+   ============================================= */
+#sectionKerja {
+    border-color: #28a745 !important;
+    background-color: #f8fff8 !important;
+}
+
+#sectionKerja h5,
+#sectionKerja h6 {
+    margin-bottom: 1rem;
+}
+
+#sectionKerja hr {
+    border-color: #c3e6cb;
+}
+
+/* =============================================
+   LAPAK TABLE
+   ============================================= */
+#tableLapakKaryawan .btn-pilih-lapak {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+#tableLapakKaryawan td {
+    vertical-align: middle;
+}
+
+#tableLapakKaryawan tr.selected {
+    background-color: #d4edda !important;
+}
+
+#tableLapakKaryawan tr.table-success {
+    background-color: rgba(40, 167, 69, 0.15);
+}
+
+/* =============================================
+   STATUS BADGES IN RADIO
+   ============================================= */
+.custom-control-label .badge {
+    font-size: 0.85rem;
+    padding: 0.35em 0.65em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.custom-control-label .badge:hover {
+    opacity: 0.85;
+}
+
+.custom-control-input:checked + .custom-control-label .badge {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Specific status badge styles when checked */
+.custom-control-input:checked + .custom-control-label .badge.badge-success {
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-primary {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-secondary {
+    box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-warning {
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-info {
+    box-shadow: 0 0 0 3px rgba(23, 162, 184, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-danger {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.35);
+}
+
+/* =============================================
+   OMSET INPUT
+   ============================================= */
+#omset_harian {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+#omset_harian:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* =============================================
+   LOADING STATE
+   ============================================= */
+.btn-loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-loading .fa-spinner {
+    margin-right: 0.5rem;
+}
+
+/* =============================================
+   DUPLICATE WARNING
+   ============================================= */
+#duplicateWarning {
+    animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+/* =============================================
+   CARD STYLING
+   ============================================= */
+#cardLapakKaryawan .card-body.p-0 {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+#cardLapakKaryawan .card-footer {
+    font-size: 0.8rem;
+}
+
+/* =============================================
+   LOADING SPINNER
+   ============================================= */
+#loadingLapak {
+    padding: 2rem;
+}
+
+#loadingLapak .fa-spinner {
+    color: #ffc107;
+}
+
+/* =============================================
+   NO LAPAK MESSAGE
+   ============================================= */
+#noLapakMessage {
+    padding: 1.5rem;
+}
+
+#noLapakMessage .fa-store-slash {
+    opacity: 0.5;
+}
+
+/* =============================================
+   FORM VALIDATION
+   ============================================= */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: #dc3545;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23dc3545' viewBox='0 0 12 12'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.was-validated .custom-control-input:invalid ~ .custom-control-label::before,
+.custom-control-input.is-invalid ~ .custom-control-label::before {
+    border-color: #dc3545;
+}
+
+/* =============================================
+   KETERANGAN CHARACTER COUNT
+   ============================================= */
+#keteranganCount {
+    font-weight: bold;
+}
+
+/* =============================================
+   QUICK LINKS SIDEBAR
+   ============================================= */
+.card-info .btn-block {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.card-info .btn-block i {
+    width: 20px;
+    margin-right: 0.5rem;
+}
+
+/* =============================================
+   TARGET BONUS TABLE
+   ============================================= */
+.card-success .table-sm td {
+    padding: 0.5rem;
+    vertical-align: middle;
+}
+
+.card-success .fa-medal {
+    margin-right: 0.25rem;
+}
+
+/* =============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================= */
+@media (max-width: 768px) {
+    .custom-control-inline-block {
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+    
+    #infoKaryawan .row > div {
+        margin-bottom: 0.5rem;
+    }
+    
+    #omset_harian {
+        font-size: 1rem;
+    }
+    
+    .card-info .btn-block {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    #sectionKerja {
+        padding: 1rem !important;
+    }
+    
+    #sectionKerja .row .col-md-6,
+    #sectionKerja .row .col-md-7,
+    #sectionKerja .row .col-md-5 {
+        margin-bottom: 1rem;
+    }
+    
+    .card-footer .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .card-footer .float-right {
+        float: none !important;
+    }
+}
+
+/* =============================================
+   ALERT ANIMATION
+   ============================================= */
+.alert.fade.show {
+    animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* =============================================
+   INPUT GROUP STYLING
+   ============================================= */
+.input-group-text {
+    background-color: #e9ecef;
+    font-weight: 500;
+}
+
+.input-group .form-control-lg {
+    font-size: 1.1rem;
+}
+
+/* =============================================
+   TIME INPUT STYLING
+   ============================================= */
+input[type="time"] {
+    padding-right: 0.5rem;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* =============================================
+   BREADCRUMB STYLING
+   ============================================= */
+.breadcrumb-item a {
+    color: #007bff;
+}
+
+.breadcrumb-item.active {
+    color: #6c757d;
+}

@@ -1,0 +1,4 @@
+<FilesMatch "\.(pdf)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>

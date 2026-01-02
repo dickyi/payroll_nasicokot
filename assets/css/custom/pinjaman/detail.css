@@ -1,0 +1,447 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/pinjaman/detail.css
+ * Stylesheet untuk halaman Detail Pinjaman
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    margin-bottom: 1rem;
+    border: 0;
+}
+
+.card-outline.card-primary {
+    border-top: 3px solid #007bff;
+}
+
+.card-outline.card-info {
+    border-top: 3px solid #17a2b8;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: transparent;
+}
+
+.card-header .card-title {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.card-header .card-tools {
+    float: right;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-body.p-0 {
+    padding: 0;
+}
+
+.card-footer {
+    padding: 0.75rem 1.25rem;
+    background-color: rgba(0,0,0,.03);
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* ============================================
+   STATUS BADGE (Large)
+   ============================================ */
+.badge.px-4.py-2 {
+    font-size: 1rem !important;
+    padding: 0.5rem 1.5rem !important;
+    border-radius: 0.25rem;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+/* ============================================
+   INFO ROWS
+   ============================================ */
+.row.mb-3 > .col-5 {
+    font-size: 0.9rem;
+}
+
+.row.mb-3 > .col-7 {
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   PROGRESS BAR
+   ============================================ */
+.progress {
+    border-radius: 0.25rem;
+    background-color: #e9ecef;
+    overflow: hidden;
+}
+
+.progress-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #fff;
+    transition: width 0.6s ease;
+}
+
+.progress-bar.bg-success {
+    background-color: #28a745 !important;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    padding: 0.75rem;
+}
+
+.table thead.bg-info {
+    background-color: #17a2b8 !important;
+}
+
+.table thead.bg-info th {
+    color: #fff;
+    border-color: rgba(255,255,255,0.2);
+    font-weight: 600;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table tfoot.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.table tfoot td {
+    font-weight: 600;
+}
+
+/* ============================================
+   TIMELINE STYLING
+   ============================================ */
+.timeline {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #ddd;
+    left: 31px;
+    margin: 0;
+    border-radius: 2px;
+}
+
+.timeline > div {
+    position: relative;
+    margin-right: 10px;
+    margin-bottom: 15px;
+}
+
+.timeline > div > .timeline-item {
+    margin-left: 60px;
+    margin-right: 15px;
+    margin-top: 0;
+    background: #fff;
+    border-radius: 3px;
+    padding: 0;
+    position: relative;
+    border: 1px solid #ddd;
+}
+
+.timeline > div > .timeline-item > .time {
+    float: right;
+    padding: 10px;
+    font-size: 12px;
+    color: #999;
+}
+
+.timeline > div > .timeline-item > .timeline-header {
+    margin: 0;
+    padding: 10px;
+    border-bottom: 1px solid #f4f4f4;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.timeline > div > .timeline-item > .timeline-body {
+    padding: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.timeline > div > i {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+    position: absolute;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 30px;
+    color: #fff;
+    left: 18px;
+    top: 0;
+}
+
+.timeline > .time-label > span {
+    font-weight: 600;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.timeline > .time-label {
+    margin-bottom: 10px;
+}
+
+/* Timeline icon colors */
+.timeline > div > i.bg-success { background-color: #28a745 !important; }
+.timeline > div > i.bg-info { background-color: #17a2b8 !important; }
+.timeline > div > i.bg-danger { background-color: #dc3545 !important; }
+.timeline > div > i.bg-gray { background-color: #adb5bd !important; }
+.timeline > div > i.bg-primary { background-color: #007bff !important; }
+
+/* Timeline label colors */
+.time-label .bg-primary { background-color: #007bff !important; }
+.time-label .bg-success { background-color: #28a745 !important; }
+.time-label .bg-danger { background-color: #dc3545 !important; }
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-default {
+    background-color: #f8f9fa;
+    border-color: #ddd;
+    color: #444;
+}
+
+.btn-default:hover {
+    background-color: #e9ecef;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: #fff;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.btn-outline-danger {
+    color: #dc3545;
+    border-color: #dc3545;
+    background-color: transparent;
+}
+
+.btn-outline-danger:hover {
+    color: #fff;
+    background-color: #dc3545;
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-primary { color: #007bff !important; }
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-muted { color: #6c757d !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+.small, small {
+    font-size: 0.875em;
+}
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+hr {
+    margin: 1rem 0;
+    border: 0;
+    border-top: 1px solid rgba(0,0,0,.1);
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.table tbody td.text-center.text-muted {
+    padding: 2rem 1rem;
+}
+
+.table tbody td .fa-info-circle {
+    margin-right: 0.25rem;
+}
+
+/* ============================================
+   CICILAN BADGE
+   ============================================ */
+.table .badge-secondary {
+    font-size: 0.85em;
+    padding: 0.3em 0.6em;
+}
+
+.table .badge-success,
+.table .badge-info,
+.table .badge-warning {
+    font-size: 0.8em;
+}
+
+/* ============================================
+   FLOAT UTILITIES
+   ============================================ */
+.float-right {
+    float: right !important;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-md-5,
+    .col-md-7 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .col-md-5 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .row.mb-3 > .col-5,
+    .row.mb-3 > .col-7 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .row.mb-3 > .col-5 {
+        margin-bottom: 0.25rem;
+        font-weight: 600;
+    }
+    
+    .row.mb-3 > .col-7 {
+        margin-bottom: 0.75rem;
+    }
+    
+    .card-footer .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .card-footer .btn.float-right {
+        float: none !important;
+    }
+    
+    .card-footer .btn:last-child {
+        margin-bottom: 0;
+    }
+    
+    .timeline::before {
+        left: 20px;
+    }
+    
+    .timeline > div > .timeline-item {
+        margin-left: 45px;
+    }
+    
+    .timeline > div > i {
+        left: 7px;
+        width: 26px;
+        height: 26px;
+        line-height: 26px;
+        font-size: 10px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .badge.px-4.py-2 {
+        font-size: 0.9rem !important;
+        padding: 0.4rem 1rem !important;
+    }
+    
+    .card-header .card-title {
+        font-size: 0.95rem;
+    }
+    
+    .h5 {
+        font-size: 1.1rem;
+    }
+}

@@ -1,0 +1,456 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/uang_bersih_alat/generate.css
+ * Stylesheet untuk halaman Generate Uang Bersih Alat
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-primary {
+    border-top-color: #007bff;
+}
+
+.card-outline.card-info {
+    border-top-color: #17a2b8;
+}
+
+.card-outline.card-secondary {
+    border-top-color: #6c757d;
+}
+
+.card-outline.card-warning {
+    border-top-color: #ffc107;
+}
+
+.card-success .card-header {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.card-primary .card-header {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.card-header.py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+/* ============================================
+   LAPAK LIST STYLING
+   ============================================ */
+.lapak-list {
+    background-color: #f8f9fa;
+}
+
+.lapak-list .custom-control {
+    padding-left: 1.75rem;
+    margin-bottom: 0.25rem;
+}
+
+.lapak-list .custom-control-label {
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   QUICK NOMINAL BUTTONS
+   ============================================ */
+.btn-nominal {
+    min-width: 50px;
+    transition: all 0.2s ease;
+}
+
+.btn-nominal:hover {
+    transform: translateY(-1px);
+}
+
+.btn-nominal.active {
+    background-color: #007bff !important;
+    color: white !important;
+    border-color: #007bff !important;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.3);
+}
+
+/* ============================================
+   ACCORDION STYLING
+   ============================================ */
+.accordion .card {
+    border-radius: 0;
+}
+
+.accordion .card:first-child {
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+}
+
+.accordion .card:last-child {
+    border-bottom-left-radius: 0.25rem;
+    border-bottom-right-radius: 0.25rem;
+}
+
+.accordion .card-header {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+}
+
+.accordion .btn-link {
+    color: #333;
+    text-decoration: none;
+    width: 100%;
+}
+
+.accordion .btn-link:hover {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.accordion .btn-link:focus {
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.accordion .btn-link .fa-chevron-down {
+    transition: transform 0.3s ease;
+}
+
+.accordion .btn-link:not(.collapsed) .fa-chevron-down {
+    transform: rotate(180deg);
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table-sm td,
+.table-sm th {
+    padding: 0.4rem 0.5rem;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-success {
+    background-color: rgba(40, 167, 69, 0.15) !important;
+}
+
+.table-warning {
+    background-color: rgba(255, 193, 7, 0.2) !important;
+}
+
+.thead-light th {
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+    font-weight: 600;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #212529; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-secondary { background-color: #6c757d; color: #fff; }
+.badge-primary { background-color: #007bff; color: #fff; }
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:disabled {
+    background-color: #28a745;
+    border-color: #28a745;
+    opacity: 0.65;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-default {
+    background-color: #f8f9fa;
+    border-color: #ddd;
+    color: #333;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+/* ============================================
+   CALLOUT STYLING
+   ============================================ */
+.callout {
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    border-left: 5px solid #e9ecef;
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+    background-color: #f0f9fa;
+}
+
+.callout.py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-control {
+    border-radius: 0.25rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-control-sm {
+    height: calc(1.5em + 0.5rem + 2px);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   INPUT GROUP STYLING
+   ============================================ */
+.input-group-text {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+}
+
+.input-group-prepend .input-group-text {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* ============================================
+   CHECKBOX STYLING
+   ============================================ */
+.custom-control-input:checked ~ .custom-control-label::before {
+    border-color: #28a745;
+    background-color: #28a745;
+}
+
+.custom-checkbox .custom-control-label::before {
+    border-radius: 0.25rem;
+}
+
+/* ============================================
+   CONTENT HEADER
+   ============================================ */
+.content-header {
+    padding: 15px 0.5rem;
+}
+
+.content-header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+/* ============================================
+   BREADCRUMB STYLING
+   ============================================ */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+}
+
+/* ============================================
+   STATISTICS TABLE
+   ============================================ */
+.card-body.p-0 .table {
+    margin-bottom: 0;
+}
+
+.bg-success.text-white td {
+    color: #fff !important;
+}
+
+.bg-warning td {
+    color: #212529 !important;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.fa-inbox.fa-4x {
+    font-size: 4rem;
+    opacity: 0.5;
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+.text-info { color: #17a2b8 !important; }
+.text-primary { color: #007bff !important; }
+.text-muted { color: #6c757d !important; }
+
+/* ============================================
+   FLEX UTILITIES
+   ============================================ */
+.d-flex {
+    display: flex !important;
+}
+
+.flex-wrap {
+    flex-wrap: wrap !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+/* ============================================
+   COLLAPSED CARD
+   ============================================ */
+.collapsed-card .card-body,
+.collapsed-card .card-footer {
+    display: none;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-lg-4 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .breadcrumb {
+        display: none;
+    }
+    
+    .btn-group.btn-group-sm {
+        flex-wrap: wrap;
+    }
+    
+    .btn-nominal {
+        margin-bottom: 0.25rem;
+    }
+    
+    .card-footer .text-right {
+        text-align: left !important;
+        margin-top: 0.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .accordion .card-header {
+        padding: 0.4rem 0.75rem;
+    }
+    
+    .accordion .btn-link {
+        font-size: 0.9rem;
+    }
+    
+    .table-sm td,
+    .table-sm th {
+        padding: 0.3rem;
+        font-size: 0.85rem;
+    }
+    
+    .lapak-list {
+        max-height: 150px !important;
+    }
+}

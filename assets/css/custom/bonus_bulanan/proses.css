@@ -1,0 +1,366 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/bonus_bulanan/proses.css
+ * Stylesheet untuk halaman Proses Bonus Bulanan
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   PROGRESS CARD
+   ============================================ */
+.progress-card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-card .progress {
+    height: 8px;
+    border-radius: 4px;
+}
+
+/* ============================================
+   STATS ICON
+   ============================================ */
+.stats-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+/* ============================================
+   KARYAWAN CHECKBOX WRAPPER
+   ============================================ */
+.karyawan-checkbox-wrapper {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.karyawan-item {
+    padding: 10px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s;
+}
+
+.karyawan-item:hover {
+    background: #f8f9fa;
+}
+
+.karyawan-item:last-child {
+    border-bottom: none;
+}
+
+.karyawan-item .lapak-badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 3px;
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+/* ============================================
+   PENUGASAN BADGES
+   ============================================ */
+.karyawan-item .penugasan-badge {
+    font-size: 0.65rem;
+    padding: 2px 5px;
+    border-radius: 3px;
+    margin-left: 4px;
+}
+
+.penugasan-badge.tetap { background: #d4edda; color: #155724; }
+.penugasan-badge.magang { background: #cce5ff; color: #004085; }
+.penugasan-badge.rotasi { background: #fff3cd; color: #856404; }
+.penugasan-badge.backup { background: #e2e3e5; color: #383d41; }
+
+/* ============================================
+   PRIMARY BADGE
+   ============================================ */
+.primary-badge {
+    font-size: 0.6rem;
+    padding: 2px 4px;
+    border-radius: 3px;
+    background: #007bff;
+    color: #fff;
+    font-weight: 700;
+}
+
+/* ============================================
+   PREVIEW TABLE
+   ============================================ */
+.preview-table th {
+    background: #f8f9fa;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.preview-table td {
+    vertical-align: middle;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   SUMMARY CARD
+   ============================================ */
+.summary-card {
+    border-left: 4px solid;
+    border-radius: 8px;
+}
+
+.summary-card.primary { border-left-color: #007bff; }
+.summary-card.success { border-left-color: #28a745; }
+.summary-card.warning { border-left-color: #ffc107; }
+.summary-card.danger { border-left-color: #dc3545; }
+.summary-card.info { border-left-color: #17a2b8; }
+.summary-card.purple { border-left-color: #6f42c1; }
+.summary-card.orange { border-left-color: #fd7e14; }
+
+/* ============================================
+   LOADING OVERLAY
+   ============================================ */
+.loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255,255,255,0.9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-radius: 8px;
+}
+
+/* ============================================
+   BADGE STATUS
+   ============================================ */
+.badge-status {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* ============================================
+   LAPAK FILTER CARD
+   ============================================ */
+.lapak-filter-card {
+    border: 2px dashed #dee2e6;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.lapak-filter-card.active {
+    border-color: #28a745;
+    background: #f8fff8;
+}
+
+/* ============================================
+   LAPAK INFO BADGE
+   ============================================ */
+.lapak-info-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+/* ============================================
+   SEARCH KARYAWAN
+   ============================================ */
+.search-karyawan {
+    border-radius: 20px;
+    padding-left: 35px;
+}
+
+.search-karyawan-wrapper {
+    position: relative;
+}
+
+.search-karyawan-wrapper i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #adb5bd;
+}
+
+/* ============================================
+   FUEL BADGE
+   ============================================ */
+.fuel-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.fuel-badge.lapak { background: #fff3cd; color: #856404; }
+.fuel-badge.karyawan { background: #cce5ff; color: #004085; }
+.fuel-badge.none { background: #f8f9fa; color: #6c757d; }
+
+/* ============================================
+   PENUGASAN SUMMARY
+   ============================================ */
+.penugasan-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.penugasan-summary-item {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+}
+
+.penugasan-summary-item.tetap { border-color: #28a745; }
+.penugasan-summary-item.magang { border-color: #17a2b8; }
+.penugasan-summary-item.rotasi { border-color: #ffc107; }
+.penugasan-summary-item.backup { border-color: #6c757d; }
+
+/* ============================================
+   MAGANG INFO
+   ============================================ */
+.magang-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-gradient-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+}
+
+.shadow-primary {
+    box-shadow: 0 4px 20px 0 rgba(102, 126, 234, 0.5);
+}
+
+.border-radius-lg {
+    border-radius: 0.75rem;
+}
+
+.border-radius-md {
+    border-radius: 0.5rem;
+}
+
+/* ============================================
+   ICON SHAPE
+   ============================================ */
+.icon-shape {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .summary-card .card-body {
+        padding: 10px !important;
+    }
+    
+    .summary-card h4,
+    .summary-card h5 {
+        font-size: 1rem;
+    }
+    
+    .karyawan-checkbox-wrapper {
+        max-height: 300px;
+    }
+    
+    .preview-table {
+        font-size: 0.75rem;
+    }
+    
+    .preview-table th,
+    .preview-table td {
+        padding: 6px 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .magang-info {
+        padding: 8px 12px;
+    }
+    
+    .magang-info .fa-2x {
+        font-size: 1.5rem;
+    }
+    
+    .btn-proses-lapak {
+        font-size: 0.7rem;
+        padding: 4px 8px;
+    }
+}
+
+/* ============================================
+   MODAL STYLING
+   ============================================ */
+#modalProsesLapak .modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+}
+
+#modalProsesLapak .modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+/* ============================================
+   HASIL PROSES CARDS
+   ============================================ */
+#hasilProses .card {
+    border: none;
+    border-radius: 8px;
+}
+
+#hasilProses .card h3 {
+    font-size: 2rem;
+    margin-bottom: 0;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+.opacity-5 { opacity: 0.5; }
+.opacity-7 { opacity: 0.7; }
+.opacity-9 { opacity: 0.9; }
+.opacity-10 { opacity: 1; }
+
+.fw-bold { font-weight: 700; }
+.font-weight-bold { font-weight: 700; }
+.font-weight-bolder { font-weight: 800; }
+
+.text-lg { font-size: 1.25rem; }
+.text-sm { font-size: 0.875rem; }

@@ -1,0 +1,423 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/laporan/rekap_tahunan.css
+ * Stylesheet untuk halaman Laporan Rekap Tahunan
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    border: 0;
+    margin-bottom: 1rem;
+}
+
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-primary { border-top-color: #007bff; }
+.card-outline.card-info { border-top-color: #17a2b8; }
+.card-outline.card-success { border-top-color: #28a745; }
+.card-outline.card-warning { border-top-color: #ffc107; }
+.card-outline.card-danger { border-top-color: #dc3545; }
+.card-outline.card-secondary { border-top-color: #6c757d; }
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: transparent;
+}
+
+.card-footer {
+    background-color: rgba(0,0,0,.03);
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* ============================================
+   SMALL BOX (SUMMARY CARDS)
+   ============================================ */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.small-box > .inner {
+    padding: 10px;
+}
+
+.small-box > .inner h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    white-space: nowrap;
+    padding: 0;
+}
+
+.small-box > .inner p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.small-box > .icon {
+    color: rgba(0,0,0,.15);
+    z-index: 0;
+}
+
+.small-box > .icon > i {
+    font-size: 70px;
+    opacity: 0.3;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    transition: transform .3s linear;
+}
+
+.small-box:hover > .icon > i {
+    transform: scale(1.1);
+}
+
+.small-box-footer {
+    display: block;
+    padding: 3px 0;
+    text-align: center;
+    color: rgba(255,255,255,.8);
+    background: rgba(0,0,0,.1);
+    text-decoration: none;
+}
+
+.small-box-footer:hover {
+    background: rgba(0,0,0,.15);
+    color: #fff;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-primary { background: linear-gradient(to right, #007bff, #0056b3) !important; color: #fff; }
+.bg-gradient-success { background: linear-gradient(to right, #28a745, #1e7e34) !important; color: #fff; }
+.bg-gradient-warning { background: linear-gradient(to right, #ffc107, #d39e00) !important; color: #212529; }
+.bg-gradient-danger { background: linear-gradient(to right, #dc3545, #bd2130) !important; color: #fff; }
+.bg-gradient-info { background: linear-gradient(to right, #17a2b8, #117a8b) !important; color: #fff; }
+
+/* ============================================
+   INFO BOX
+   ============================================ */
+.info-box {
+    display: flex;
+    min-height: 80px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+}
+
+.info-box .info-box-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    font-size: 1.875rem;
+    border-radius: 0.25rem;
+}
+
+.info-box .info-box-content {
+    flex: 1;
+    padding: 5px 10px;
+}
+
+.info-box .info-box-text {
+    display: block;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+}
+
+.info-box .info-box-number {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.075);
+}
+
+/* Table Header Colors */
+.table thead.bg-secondary { background-color: #6c757d !important; }
+.table thead.bg-success { background-color: #28a745 !important; }
+.table thead.bg-warning { background-color: #ffc107 !important; }
+
+.table tfoot.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.table tfoot.bg-primary {
+    background-color: #007bff !important;
+}
+
+/* ============================================
+   DESCRIPTION BLOCK (STATISTICS)
+   ============================================ */
+.description-block {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.description-block.border-right {
+    border-right: 1px solid #dee2e6;
+}
+
+.description-header {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+.description-text {
+    text-transform: uppercase;
+    font-size: 11px;
+    color: #6c757d;
+}
+
+.description-percentage {
+    font-size: 20px;
+}
+
+/* ============================================
+   PROGRESS BAR
+   ============================================ */
+.progress {
+    display: flex;
+    overflow: hidden;
+    font-size: 0.75rem;
+    background-color: #e9ecef;
+    border-radius: 0.25rem;
+}
+
+.progress-sm {
+    height: 8px;
+}
+
+.progress-bar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    transition: width 0.6s ease;
+}
+
+.progress-bar.bg-warning { background-color: #ffc107 !important; }
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-lg {
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+}
+
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #212529; }
+.badge-danger { background-color: #dc3545; color: #fff; }
+.badge-secondary { background-color: #6c757d; color: #fff; }
+.badge-primary { background-color: #007bff; color: #fff; }
+.badge-light { background-color: #f8f9fa; color: #212529; }
+
+/* Crown icon for rank 1 */
+.fa-crown {
+    color: #ffc107;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-primary { background-color: #007bff; border-color: #007bff; }
+.btn-secondary { background-color: #6c757d; border-color: #6c757d; }
+.btn-success { background-color: #28a745; border-color: #28a745; }
+.btn-info { background-color: #17a2b8; border-color: #17a2b8; }
+.btn-warning { background-color: #ffc107; border-color: #ffc107; color: #212529; }
+
+.btn-xs {
+    padding: 0.15rem 0.35rem;
+    font-size: 0.75rem;
+}
+
+/* ============================================
+   FORM INLINE
+   ============================================ */
+.form-inline .form-group {
+    margin-right: 1rem;
+}
+
+.form-inline .form-control {
+    display: inline-block;
+    width: auto;
+}
+
+/* ============================================
+   CHART CONTAINERS
+   ============================================ */
+.chart-container {
+    position: relative;
+    height: 350px;
+}
+
+#chartTrend,
+#chartKehadiran {
+    max-height: 350px;
+}
+
+/* ============================================
+   CODE STYLING
+   ============================================ */
+code {
+    padding: 2px 6px;
+    font-size: 90%;
+    color: #e83e8c;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-primary { color: #007bff !important; }
+.text-warning { color: #ffc107 !important; }
+.text-secondary { color: #6c757d !important; }
+.text-muted { color: #6c757d !important; }
+.text-white { color: #fff !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+/* ============================================
+   ICON TEXT COLORS
+   ============================================ */
+.fa-wallet.text-primary { color: #007bff !important; }
+.fa-trophy.text-warning { color: #ffc107 !important; }
+.fa-gas-pump.text-info { color: #17a2b8 !important; }
+.fa-broom.text-secondary { color: #6c757d !important; }
+.fa-star.text-success { color: #28a745 !important; }
+.fa-minus-circle.text-danger { color: #dc3545 !important; }
+.fa-cut.text-danger { color: #dc3545 !important; }
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.fa-inbox.fa-3x {
+    font-size: 3rem;
+    opacity: 0.5;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .small-box > .inner h3 {
+        font-size: 1.3rem;
+    }
+    
+    .description-header {
+        font-size: 20px;
+    }
+    
+    .chart-container {
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .small-box > .inner h3 {
+        font-size: 1.2rem;
+    }
+    
+    .small-box > .icon > i {
+        font-size: 50px;
+    }
+    
+    .form-inline {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .form-inline .form-group {
+        margin-bottom: 0.5rem;
+        width: 100%;
+    }
+    
+    .form-inline .form-control {
+        width: 100%;
+    }
+    
+    .form-inline .btn {
+        margin-top: 0.5rem;
+        margin-right: 0.5rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .description-block.border-right {
+        border-right: none;
+        border-bottom: 1px solid #dee2e6;
+    }
+    
+    .description-header {
+        font-size: 18px;
+    }
+    
+    .description-text {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header h3 {
+        font-size: 1rem;
+    }
+    
+    .info-box .info-box-number {
+        font-size: 1rem;
+    }
+    
+    .chart-container {
+        height: 250px;
+    }
+}

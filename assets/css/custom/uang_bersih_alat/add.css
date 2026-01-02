@@ -1,0 +1,449 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/uang_bersih_alat/add.css
+ * Stylesheet untuk halaman Tambah Uang Bersih Alat
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CALLOUT STYLING
+   ============================================ */
+.callout {
+    border-radius: 0.25rem;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #ffc107;
+    background-color: rgba(255, 193, 7, 0.1);
+}
+
+.callout-warning {
+    border-left-color: #ffc107;
+    background-color: rgba(255, 193, 7, 0.1);
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+    background-color: rgba(23, 162, 184, 0.1);
+}
+
+.callout h6 {
+    margin-bottom: 0.25rem;
+}
+
+/* ============================================
+   FORM INPUT STYLING
+   ============================================ */
+#inputJumlahDisplay {
+    font-size: 1.2rem;
+    color: #28a745;
+    font-weight: 700;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-control-lg {
+    height: calc(1.5em + 1rem + 2px);
+    padding: 0.5rem 1rem;
+    font-size: 1.25rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-primary {
+    border-top-color: #007bff;
+}
+
+.card-outline.card-success {
+    border-top-color: #28a745;
+}
+
+.card-info .card-header {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.card-warning .card-header {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.card-footer.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-sm {
+    font-size: 0.7rem;
+    padding: 0.2em 0.4em;
+}
+
+.badge-light {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.btn-success:disabled {
+    background-color: #28a745;
+    border-color: #28a745;
+    opacity: 0.65;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-outline-warning {
+    color: #ffc107;
+    border-color: #ffc107;
+}
+
+.btn-outline-warning:hover {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.btn-outline-info {
+    color: #17a2b8;
+    border-color: #17a2b8;
+}
+
+.btn-outline-info:hover {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-lg {
+    padding: 0.5rem 1rem;
+    font-size: 1.1rem;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* ============================================
+   INPUT GROUP STYLING
+   ============================================ */
+.input-group-text {
+    border-radius: 0.25rem;
+}
+
+.input-group-text.bg-success {
+    background-color: #28a745 !important;
+    border-color: #28a745;
+}
+
+.input-group-prepend .input-group-text {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.input-group-append .input-group-text,
+.input-group-append .btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* ============================================
+   DROPDOWN STYLING
+   ============================================ */
+.dropdown-menu {
+    border-radius: 0.25rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-item {
+    padding: 0.5rem 1rem;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+
+.dropdown-menu-right {
+    right: 0;
+    left: auto;
+}
+
+/* ============================================
+   LIST GROUP STYLING
+   ============================================ */
+.list-group-flush .list-group-item {
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+}
+
+.list-group-item {
+    padding: 0.75rem 1rem;
+}
+
+.list-group-item:first-child {
+    border-top: 0;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table-sm td,
+.table-sm th {
+    padding: 0.3rem 0.5rem;
+}
+
+.table-borderless td,
+.table-borderless th {
+    border: 0;
+}
+
+/* ============================================
+   SELECT2 FIX
+   ============================================ */
+.select2-container--bootstrap4 .select2-selection--single {
+    height: calc(2.25rem + 2px) !important;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: calc(2.25rem) !important;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__arrow {
+    height: calc(2.25rem) !important;
+}
+
+/* ============================================
+   BREADCRUMB STYLING
+   ============================================ */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+}
+
+/* ============================================
+   CONTENT HEADER
+   ============================================ */
+.content-header {
+    padding: 15px 0.5rem;
+}
+
+.content-header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+hr {
+    margin: 1rem 0;
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   CARD BODY SECTIONS
+   ============================================ */
+.border-bottom {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125) !important;
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-primary { color: #007bff !important; }
+.text-success { color: #28a745 !important; }
+.text-warning { color: #ffc107 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-muted { color: #6c757d !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+/* ============================================
+   SIDEBAR CARD SCROLLABLE
+   ============================================ */
+.card-body[style*="max-height"] {
+    overflow-y: auto;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar {
+    width: 6px;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-thumb:hover {
+    background: #a1a1a1;
+}
+
+/* ============================================
+   QUICK ACTION BUTTONS
+   ============================================ */
+.btn.rounded-0.border-0.border-bottom {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125) !important;
+    padding: 0.75rem 1rem;
+}
+
+.btn.rounded-0.border-0.border-bottom:hover {
+    background-color: #f8f9fa;
+}
+
+/* ============================================
+   GRADIENT BACKGROUNDS
+   ============================================ */
+.bg-gradient-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+    color: #fff;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-lg-8 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .btn-lg {
+        padding: 0.4rem 0.8rem;
+        font-size: 1rem;
+    }
+    
+    #inputJumlahDisplay {
+        font-size: 1rem;
+    }
+    
+    .breadcrumb {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-group .btn {
+        border-radius: 0.25rem !important;
+        margin-bottom: 0.25rem;
+    }
+    
+    .input-group {
+        flex-wrap: wrap;
+    }
+}

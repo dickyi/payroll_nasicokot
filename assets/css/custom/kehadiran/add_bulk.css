@@ -1,0 +1,301 @@
+/**
+ * Kehadiran Add Bulk Page Styles
+ * Path: assets/css/custom/kehadiran/add_bulk.css
+ * Version: 3.0
+ */
+
+/* =============================================
+   FORM INPUT SIZING
+   ============================================= */
+.select-status {
+    min-width: 110px;
+    font-size: 0.8rem;
+}
+
+.select-lapak {
+    min-width: 80px;
+    font-size: 0.75rem;
+}
+
+.input-omset {
+    min-width: 85px;
+    font-size: 0.8rem;
+}
+
+.input-porsi {
+    min-width: 55px;
+    font-size: 0.8rem;
+}
+
+.input-jam {
+    min-width: 75px;
+    font-size: 0.8rem;
+}
+
+.input-keterangan {
+    min-width: 100px;
+    font-size: 0.75rem;
+}
+
+/* =============================================
+   ROW FILTERING
+   ============================================= */
+.row-karyawan.filtered-out {
+    display: none;
+}
+
+/* =============================================
+   TABLE STYLING
+   ============================================= */
+.table td {
+    vertical-align: middle;
+    padding: 0.4rem;
+}
+
+.table th {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.table-head-fixed thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* =============================================
+   BADGE SIZING
+   ============================================= */
+.badge-lg {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+/* =============================================
+   ROW HIGHLIGHT BASED ON STATUS - v3.0
+   ============================================= */
+.row-karyawan.status-kerja {
+    background-color: #d4edda !important;
+}
+
+.row-karyawan.status-libur-massal {
+    background-color: #d1ecf1 !important;
+}
+
+.row-karyawan.status-sakit-izin {
+    background-color: #fff3cd !important;
+}
+
+.row-karyawan.status-alpha {
+    background-color: #f8d7da !important;
+}
+
+/* =============================================
+   INVALID FIELD HIGHLIGHT
+   ============================================= */
+.is-invalid {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5 !important;
+}
+
+/* =============================================
+   KARYAWAN PHOTO STYLING
+   ============================================= */
+.row-karyawan .img-circle {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+
+/* =============================================
+   BADGE OUTLINE VARIANTS
+   ============================================= */
+.badge-outline-warning {
+    color: #856404;
+    background-color: transparent;
+    border: 1px solid #ffc107;
+}
+
+.badge-outline-info {
+    color: #0c5460;
+    background-color: transparent;
+    border: 1px solid #17a2b8;
+}
+
+/* =============================================
+   INFO CARD COLLAPSE STATE
+   ============================================= */
+.card.collapsed-card .card-body {
+    display: none;
+}
+
+/* =============================================
+   QUICK ACTION BUTTONS
+   ============================================= */
+.card-body.py-2 .btn-group {
+    margin-bottom: 0.25rem;
+}
+
+/* =============================================
+   LIBUR MASSAL INDICATOR
+   ============================================= */
+#liburMassalIndicator {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =============================================
+   CUSTOM CHECKBOX ALIGNMENT
+   ============================================= */
+.custom-control.custom-checkbox {
+    padding-left: 1.75rem;
+}
+
+.table td .custom-control.custom-checkbox {
+    min-height: 1rem;
+    margin-bottom: 0;
+}
+
+/* =============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================= */
+@media (max-width: 992px) {
+    .select-status {
+        min-width: 100px;
+    }
+    
+    .select-lapak {
+        min-width: 70px;
+    }
+    
+    .input-omset {
+        min-width: 75px;
+    }
+    
+    .input-jam {
+        min-width: 65px;
+    }
+}
+
+@media (max-width: 768px) {
+    .table th,
+    .table td {
+        padding: 0.3rem;
+        font-size: 0.75rem;
+    }
+    
+    .select-status,
+    .select-lapak,
+    .input-omset,
+    .input-porsi,
+    .input-jam,
+    .input-keterangan {
+        font-size: 0.7rem;
+    }
+    
+    .badge-lg {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.75rem;
+    }
+    
+    .row-karyawan .img-circle {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+/* =============================================
+   SWAL CUSTOMIZATION
+   ============================================= */
+.swal2-html-container .table {
+    margin-bottom: 0;
+}
+
+.swal2-html-container .table td {
+    padding: 0.5rem;
+    vertical-align: middle;
+}
+
+/* =============================================
+   SCROLLABLE TABLE CONTAINER
+   ============================================= */
+.card-body.table-responsive {
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+.card-body.table-responsive::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.card-body.table-responsive::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.card-body.table-responsive::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.card-body.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* =============================================
+   FORM GROUP ADJUSTMENTS
+   ============================================= */
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.form-group small.text-muted {
+    display: block;
+    margin-top: 0.25rem;
+}
+
+/* =============================================
+   ALERT CUSTOMIZATION
+   ============================================= */
+.alert h5 {
+    margin-bottom: 0.5rem;
+}
+
+.alert p.mb-0 {
+    margin-bottom: 0;
+}
+
+/* =============================================
+   INFO CARD TABLE
+   ============================================= */
+.card-info .table-sm td {
+    padding: 0.4rem 0.5rem;
+}
+
+.card-info .table-sm .badge {
+    font-size: 0.75rem;
+}
+
+/* =============================================
+   LOADING STATE
+   ============================================= */
+#btnSubmit:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#btnSubmit .fa-spinner {
+    margin-right: 0.5rem;
+}

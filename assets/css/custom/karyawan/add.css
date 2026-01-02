@@ -1,0 +1,347 @@
+/**
+ * Karyawan Add Page Styles
+ * Path: assets/css/custom/karyawan/add.css
+ * Version: 2.1 - Migration v2
+ */
+
+/* =============================================
+   CARD STYLING
+   ============================================= */
+.card-outline {
+    border-top-width: 3px;
+}
+
+/* =============================================
+   FORM STYLING
+   ============================================= */
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+/* =============================================
+   CUSTOM FILE INPUT
+   ============================================= */
+.custom-file-label::after {
+    content: "Browse";
+}
+
+/* =============================================
+   IMAGE THUMBNAIL
+   ============================================= */
+.img-thumbnail {
+    border-radius: 8px;
+}
+
+/* =============================================
+   CUSTOM CONTROL (RADIO/CHECKBOX)
+   ============================================= */
+.custom-control-label {
+    cursor: pointer;
+}
+
+/* =============================================
+   CALLOUT STYLING
+   ============================================= */
+.callout {
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .12);
+    border-left: 5px solid #17a2b8;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+    background-color: #f8f9fa;
+}
+
+.callout h6 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* =============================================
+   GAJI PREVIEW CARDS
+   ============================================= */
+.card.bg-gradient-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+}
+
+.card.bg-info {
+    background-color: #17a2b8 !important;
+}
+
+.card.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.opacity-50 {
+    opacity: 0.5;
+}
+
+/* =============================================
+   PREVIEW GAJI STYLING
+   ============================================= */
+#previewGaji {
+    background-color: #e8f4fd;
+    border-color: #b8daff;
+}
+
+#previewGaji .alert-heading {
+    color: #004085;
+}
+
+#cardGajiUtama {
+    transition: all 0.3s ease;
+}
+
+#cardGajiUtama.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+/* =============================================
+   GAJI COMPARISON SECTION
+   ============================================= */
+#gajiComparisonSection .card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#gajiComparisonSection .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#gajiComparisonSection .card.bg-primary,
+#gajiComparisonSection .card.bg-warning,
+#gajiComparisonSection .card.bg-info {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================================
+   TABLE ROW HIGHLIGHT
+   ============================================= */
+.table-success {
+    background-color: rgba(40, 167, 69, 0.15) !important;
+}
+
+.table-success td {
+    font-weight: 600;
+}
+
+/* =============================================
+   ALERT INFO GAJI
+   ============================================= */
+#alertInfoGaji {
+    transition: all 0.3s ease;
+}
+
+#alertInfoGaji.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+#alertInfoGaji.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+}
+
+/* =============================================
+   INPUT GROUP STYLING
+   ============================================= */
+.input-group-text {
+    background-color: #f8f9fa;
+}
+
+.input-group .btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* =============================================
+   BADGE STYLING
+   ============================================= */
+.badge-secondary {
+    background-color: #6c757d;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+}
+
+.badge-light {
+    background-color: #f8f9fa;
+    color: #212529;
+    border: 1px solid #dee2e6;
+}
+
+/* =============================================
+   SELECT2 ADJUSTMENTS
+   ============================================= */
+.select2-container--bootstrap4 .select2-selection {
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    min-height: calc(2.25rem + 2px);
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: calc(2.25rem - 2px);
+}
+
+.select2-container--bootstrap4 .select2-results__option--highlighted {
+    background-color: #007bff;
+}
+
+/* =============================================
+   NIK INPUT UPPERCASE
+   ============================================= */
+#nik {
+    text-transform: uppercase;
+}
+
+#nik::placeholder {
+    text-transform: none;
+}
+
+/* =============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================= */
+@media (max-width: 768px) {
+    .card-footer .d-flex {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .card-footer .d-flex > div {
+        display: flex;
+        gap: 5px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .card-footer .btn {
+        flex: 1;
+        min-width: 100px;
+    }
+    
+    #gajiComparisonSection .col-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    #cardGajiUtama .card-body {
+        padding: 1rem;
+    }
+    
+    #cardGajiUtama h2 {
+        font-size: 1.5rem;
+    }
+    
+    #cardGajiUtama .fa-3x {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .row > .col-md-6:first-child {
+        margin-bottom: 1rem;
+    }
+    
+    .form-group label {
+        font-size: 0.875rem;
+    }
+    
+    .callout {
+        padding: 0.75rem;
+    }
+    
+    .callout h6 {
+        font-size: 0.9rem;
+    }
+    
+    .callout p {
+        font-size: 0.8rem;
+    }
+}
+
+/* =============================================
+   ANIMATION
+   ============================================= */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.card.bg-gradient-success {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.card.bg-warning #previewGajiPokok {
+    color: #212529 !important;
+}
+
+/* =============================================
+   LOADING STATE
+   ============================================= */
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.fa-spinner {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* =============================================
+   PRINT STYLES
+   ============================================= */
+@media print {
+    .card-tools,
+    .btn,
+    #imagePreview,
+    #gajiComparisonSection,
+    .callout {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .form-control {
+        border: none;
+        padding: 0;
+    }
+}

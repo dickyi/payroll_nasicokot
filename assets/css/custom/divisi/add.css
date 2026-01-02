@@ -1,0 +1,200 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/divisi/add.css
+ * Stylesheet untuk halaman Tambah Divisi
+ * VERSION: 2.4
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-control.bg-light {
+    background-color: #f8f9fa !important;
+    cursor: not-allowed;
+}
+
+/* ============================================
+   CURRENCY INPUT STYLING
+   ============================================ */
+.currency-input {
+    text-align: right;
+    font-family: 'Consolas', 'Monaco', monospace;
+    letter-spacing: 0.5px;
+}
+
+.currency-input:focus {
+    background-color: #fffef0;
+}
+
+/* ============================================
+   CALLOUT STYLING
+   ============================================ */
+.callout {
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+    border-left: 5px solid #17a2b8;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+}
+
+.callout-warning {
+    border-left-color: #ffc107;
+}
+
+.callout-success {
+    border-left-color: #28a745;
+}
+
+.callout-danger {
+    border-left-color: #dc3545;
+}
+
+.callout h6 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* ============================================
+   INPUT GROUP STYLING
+   ============================================ */
+.input-group-text {
+    min-width: 45px;
+    justify-content: center;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table-sm td, 
+.table-sm th {
+    padding: 0.5rem;
+}
+
+/* ============================================
+   PREVIEW TABLE
+   ============================================ */
+#preview_tetap_bulanan,
+#preview_kontrak_bulanan,
+#preview_magang_bulanan {
+    font-weight: 600;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge-lg {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.6rem;
+}
+
+/* ============================================
+   RESPONSIVE STYLING
+   ============================================ */
+@media (max-width: 768px) {
+    .card-footer .d-flex {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .card-footer .d-flex > div {
+        display: flex;
+        gap: 5px;
+        justify-content: center;
+    }
+    
+    .card-footer .d-flex > div .btn {
+        flex: 1;
+    }
+    
+    /* Stack columns on mobile */
+    .col-lg-6 {
+        margin-bottom: 1rem;
+    }
+    
+    /* Smaller font for preview table on mobile */
+    .table-sm {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header h3.card-title {
+        font-size: 1rem;
+    }
+    
+    .card-header .card-tools .btn {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    
+    .callout {
+        padding: 0.75rem;
+    }
+    
+    .callout ul {
+        padding-left: 1.25rem;
+    }
+}
+
+/* ============================================
+   ANIMATION
+   ============================================ */
+.currency-input {
+    transition: background-color 0.2s ease;
+}
+
+.card {
+    transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert-dismissible .close {
+    padding: 0.5rem 1rem;
+}
+
+/* ============================================
+   LOADING STATE
+   ============================================ */
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.fa-spin {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

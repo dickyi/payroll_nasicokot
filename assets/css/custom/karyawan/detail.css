@@ -1,0 +1,218 @@
+/**
+ * Karyawan Detail Page Styles
+ * Path: assets/css/custom/karyawan/detail.css
+ * Version: 2.4.1
+ */
+
+/* ============================================
+   INFO BOX STYLES
+   ============================================ */
+.info-box {
+    min-height: 80px;
+}
+
+.info-box-icon {
+    width: 60px;
+}
+
+/* ============================================
+   PROFILE STYLES
+   ============================================ */
+.profile-user-img {
+    border: 3px solid #adb5bd;
+    margin: 0 auto;
+    padding: 3px;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+.opacity-50 {
+    opacity: 0.5;
+}
+
+/* ============================================
+   NAV TABS STYLES
+   ============================================ */
+.nav-tabs .nav-link.active {
+    font-weight: 600;
+}
+
+/* ============================================
+   TABLE STYLES
+   ============================================ */
+.table-sm td, 
+.table-sm th {
+    padding: 0.4rem;
+}
+
+/* Table row highlight for active */
+.table-success {
+    background-color: rgba(40, 167, 69, 0.1) !important;
+}
+
+/* ============================================
+   CALLOUT STYLES
+   ============================================ */
+.callout {
+    border-radius: 0.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+    border-left: 5px solid #17a2b8;
+    margin-bottom: 0;
+    padding: 1rem;
+    background-color: #f8f9fa;
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+}
+
+/* ============================================
+   BADGE STYLES
+   ============================================ */
+.badge-lg {
+    font-size: 1rem;
+}
+
+/* ============================================
+   BACKGROUND STYLES
+   ============================================ */
+/* Background warning light */
+.bg-warning-light {
+    background-color: rgba(255, 193, 7, 0.15);
+}
+
+/* Background gradient teal for uang bersih alat */
+.bg-gradient-teal {
+    background: linear-gradient(180deg, #20c997 0%, #17a2b8 100%) !important;
+}
+
+/* ============================================
+   GAJI COMPARISON CARDS
+   ============================================ */
+#gajiComparisonSection .card {
+    transition: all 0.3s ease;
+}
+
+#gajiComparisonSection .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ============================================
+   LIST GROUP STYLES
+   ============================================ */
+.list-group-item {
+    border-left: none;
+    border-right: none;
+}
+
+.list-group-item:first-child {
+    border-top: none;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* ============================================
+   CARD STYLES
+   ============================================ */
+.card-outline-tabs .card-header {
+    border-bottom: none;
+}
+
+.card-outline-tabs .nav-tabs {
+    border-bottom: 1px solid rgba(0,0,0,.125);
+}
+
+/* ============================================
+   RESPONSIVE STYLES
+   ============================================ */
+@media (max-width: 768px) {
+    .info-box {
+        min-height: 70px;
+    }
+    
+    .info-box-icon {
+        width: 50px;
+    }
+    
+    .info-box-icon i {
+        font-size: 1.5rem;
+    }
+    
+    .profile-user-img {
+        width: 120px !important;
+        height: 120px !important;
+    }
+    
+    #gajiComparisonSection .col-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .btn-group-vertical {
+        width: 100%;
+    }
+    
+    .float-right {
+        float: none !important;
+        margin-top: 10px;
+    }
+}
+
+/* ============================================
+   ANIMATION STYLES
+   ============================================ */
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading spinner in cards */
+.fa-spinner {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+    .btn,
+    .card-tools,
+    .nav-tabs,
+    .alert-dismissible .close {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #dee2e6 !important;
+        box-shadow: none !important;
+    }
+    
+    .tab-pane {
+        display: block !important;
+        opacity: 1 !important;
+    }
+}

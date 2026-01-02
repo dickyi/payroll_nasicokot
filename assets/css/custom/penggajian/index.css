@@ -1,0 +1,667 @@
+/* ============================================
+ * Penggajian Index CSS - v3.6
+ * Updated with Fuel Rounding Feature
+ * Updated: 22 Desember 2025
+ * ============================================ */
+
+/* Content Header */
+.content-header {
+    padding: 15px 0;
+}
+.content-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #343a40;
+}
+
+/* Stats Cards */
+.small-box {
+    border-radius: 4px;
+    position: relative;
+    display: block;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+.small-box > .inner {
+    padding: 15px;
+}
+.small-box h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    white-space: nowrap;
+}
+.small-box h3.gaji-total {
+    font-size: 1.1rem;
+}
+.small-box p {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+.small-box .icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 50px;
+    opacity: 0.15;
+}
+
+/* Background Colors */
+.bg-info { background-color: #17a2b8 !important; color: #fff !important; }
+.bg-success { background-color: #28a745 !important; color: #fff !important; }
+.bg-warning { background-color: #ffc107 !important; color: #343a40 !important; }
+.bg-primary { background-color: #007bff !important; color: #fff !important; }
+.bg-danger { background-color: #dc3545 !important; color: #fff !important; }
+.bg-light { background-color: #f8f9fa !important; }
+
+/* Info Box for Statistics */
+.info-box {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    margin-bottom: 15px;
+    display: flex;
+    min-height: 80px;
+}
+.info-box .info-box-icon {
+    width: 70px;
+    height: auto;
+    min-height: 80px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px 0 0 4px;
+    color: #fff;
+}
+.info-box .info-box-content {
+    padding: 10px 15px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.info-box .info-box-text {
+    font-size: 0.8rem;
+    color: #6c757d;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+.info-box .info-box-number {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #343a40;
+}
+
+/* Info Box Fuel Special (v3.6) */
+.info-box-fuel {
+    border-left: 3px solid #17a2b8;
+}
+.info-box-fuel .info-box-text small {
+    text-transform: none;
+    font-weight: 500;
+}
+.info-box-fuel .fuel-comparison {
+    display: block;
+    margin-top: 2px;
+}
+
+/* Card */
+.card {
+    margin-bottom: 1rem;
+    border: 1px solid rgba(0,0,0,.125);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.card-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: #fff;
+}
+.card-header .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+.card-body {
+    padding: 15px;
+}
+.card-footer {
+    padding: 12px 15px;
+    background-color: #f8f9fa;
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* Card Outline for Stats per Lapak */
+.card-outline {
+    border-top: 3px solid;
+}
+.card-outline.card-info {
+    border-top-color: #17a2b8;
+}
+.card-outline .card-header {
+    background-color: transparent;
+}
+.card-outline .card-header .card-title {
+    font-size: 0.9rem;
+}
+
+/* Filter Card */
+.filter-card .card-body {
+    padding: 10px 15px;
+}
+.filter-card .form-control,
+.filter-card .form-select {
+    font-size: 0.875rem;
+}
+.filter-card label {
+    font-size: 0.75rem;
+}
+
+/* Table */
+.table-container {
+    overflow-x: auto;
+}
+.table {
+    width: 100%;
+    margin-bottom: 0;
+}
+.table thead th {
+    background-color: #f4f6f9;
+    border-bottom: 2px solid #dee2e6;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #6c757d;
+    padding: 8px 6px;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+.table tbody td {
+    padding: 8px 6px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 0.8rem;
+}
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0,0,0,.02);
+}
+
+/* Table Small for Stats */
+.table-sm th,
+.table-sm td {
+    padding: 6px 8px;
+    font-size: 0.75rem;
+}
+
+/* Employee Info Cell */
+.employee-info {
+    display: flex;
+    align-items: center;
+}
+.employee-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.75rem;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+.employee-details .name {
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 1px;
+    font-size: 0.8rem;
+}
+.employee-details .meta {
+    font-size: 0.7rem;
+    color: #6c757d;
+}
+.employee-details .phone {
+    font-size: 0.7rem;
+    color: #28a745;
+}
+
+/* Lapak Info Cell */
+.lapak-info {
+    line-height: 1.3;
+}
+.lapak-info .lapak-name {
+    font-weight: 500;
+    color: #343a40;
+    font-size: 0.8rem;
+    display: inline-block;
+    max-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.lapak-info .badge-sm {
+    font-size: 0.6rem;
+    padding: 2px 4px;
+}
+
+/* ============================================
+ * FUEL CELL STYLES (v3.6)
+ * ============================================ */
+
+.fuel-cell {
+    line-height: 1.3;
+    cursor: help;
+}
+
+.fuel-cell .fuel-slip {
+    font-weight: 600;
+    color: #17a2b8;
+    font-size: 0.8rem;
+}
+
+.fuel-cell .fuel-asli {
+    font-size: 0.65rem;
+    color: #8898aa;
+    text-decoration: line-through;
+}
+
+.fuel-cell .fuel-metode {
+    font-size: 0.6rem;
+    color: #6c757d;
+    background: #f0f0f0;
+    padding: 1px 4px;
+    border-radius: 2px;
+}
+
+.fuel-cell .fuel-badge {
+    display: inline-block;
+    font-size: 0.6rem;
+    padding: 1px 4px;
+    border-radius: 2px;
+    margin-left: 3px;
+}
+
+.fuel-cell .fuel-badge.positive {
+    background: #d4edda;
+    color: #155724;
+}
+
+.fuel-cell .fuel-badge.negative {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Fuel tooltip styling */
+.fuel-cell:hover .fuel-asli {
+    text-decoration: none;
+}
+
+/* Status Badges */
+.badge {
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 3px 6px;
+    border-radius: 3px;
+}
+.badge-secondary { background-color: #6c757d; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #343a40; }
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-primary { background-color: #007bff; color: #fff; }
+.badge-light { background-color: #e9ecef; color: #495057; }
+.badge-dark { background-color: #343a40; color: #fff; }
+.badge-danger { background-color: #dc3545; color: #fff; }
+
+/* Money Display */
+.money {
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 0.8rem;
+}
+.money-positive { color: #28a745; }
+.money-negative { color: #dc3545; }
+.money-total { color: #007bff; font-weight: 700; }
+
+/* Action Buttons */
+.btn-group-action {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    justify-content: center;
+}
+.btn-group-action .btn {
+    padding: 3px 6px;
+    font-size: 0.7rem;
+    border-radius: 3px;
+}
+.btn-group-action .btn-group .btn {
+    border-radius: 0;
+}
+.btn-group-action .btn-group .btn:first-child {
+    border-radius: 3px 0 0 3px;
+}
+.btn-group-action .btn-group .btn:last-child,
+.btn-group-action .btn-group .dropdown-toggle-split {
+    border-radius: 0 3px 3px 0;
+}
+
+/* WhatsApp Button */
+.btn-whatsapp {
+    background-color: #25D366;
+    border-color: #25D366;
+    color: #fff;
+}
+.btn-whatsapp:hover {
+    background-color: #1da851;
+    border-color: #1da851;
+    color: #fff;
+}
+.btn-whatsapp:disabled {
+    background-color: #85e0a3;
+    border-color: #85e0a3;
+    cursor: not-allowed;
+}
+
+/* Bulk Action Bar */
+.bulk-action-bar {
+    background-color: #007bff;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    display: none;
+    color: #fff;
+}
+.bulk-action-bar.active {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.bulk-action-bar .info {
+    font-size: 0.9rem;
+}
+.bulk-action-bar .actions .btn {
+    margin-left: 5px;
+}
+.bulk-action-bar .btn:disabled {
+    opacity: 0.5;
+}
+
+/* Period Badge */
+.period-badge {
+    background-color: #007bff;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6c757d;
+}
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #dee2e6;
+}
+
+/* Modal Improvements */
+.modal-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dee2e6;
+}
+.modal-header.bg-success { background-color: #28a745 !important; }
+.modal-header.bg-danger { background-color: #dc3545 !important; }
+.modal-header.bg-whatsapp { background-color: #25D366 !important; }
+.modal-header.bg-success,
+.modal-header.bg-danger,
+.modal-header.bg-whatsapp { color: #fff; }
+.modal-header.bg-success .close,
+.modal-header.bg-danger .close,
+.modal-header.bg-whatsapp .close { color: #fff; opacity: 0.8; }
+.modal-header.bg-success .close:hover,
+.modal-header.bg-danger .close:hover,
+.modal-header.bg-whatsapp .close:hover { opacity: 1; }
+.modal-title {
+    font-size: 1rem;
+    font-weight: 600;
+}
+.modal-body {
+    padding: 15px;
+}
+.modal-footer {
+    padding: 10px 15px;
+    border-top: 1px solid #dee2e6;
+}
+
+/* Info Box in Modal */
+.info-box-modal {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 4px;
+    padding: 12px;
+}
+.info-box-modal .row-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+.info-box-modal .row-item:last-child {
+    border-bottom: none;
+}
+
+/* WhatsApp Info Box */
+.wa-info-box {
+    background-color: #dcf8c6;
+    border-left: 3px solid #25D366;
+    padding: 12px;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    font-size: 0.875rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+.dropdown-item {
+    padding: 8px 15px;
+}
+.dropdown-item i {
+    width: 20px;
+}
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Tooltip styling for multi-line */
+.tooltip-inner {
+    text-align: left;
+    white-space: pre-line;
+    max-width: 280px;
+    font-size: 0.75rem;
+}
+
+/* Alert improvements */
+.alert {
+    border-radius: 4px;
+}
+.alert-dismissible .close {
+    padding: 0.5rem 1rem;
+}
+
+/* ============================================
+ * RESPONSIVE ADJUSTMENTS
+ * ============================================ */
+
+@media (max-width: 1200px) {
+    .table thead th,
+    .table tbody td {
+        font-size: 0.7rem;
+        padding: 6px 4px;
+    }
+    
+    .money {
+        font-size: 0.7rem;
+    }
+    
+    .fuel-cell .fuel-slip {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 992px) {
+    /* Hide some columns on tablet */
+    .table thead th:nth-child(4),
+    .table tbody td:nth-child(4) {
+        display: none; /* Lapak */
+    }
+}
+
+@media (max-width: 768px) {
+    .bulk-action-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+    .bulk-action-bar .actions {
+        margin-top: 10px;
+    }
+    .bulk-action-bar .actions .btn {
+        margin: 2px;
+    }
+    
+    .lapak-info .lapak-name {
+        max-width: 100px;
+    }
+    
+    .btn-group-action {
+        flex-direction: column;
+    }
+    
+    .small-box h3.gaji-total {
+        font-size: 0.9rem;
+    }
+    
+    .info-box {
+        min-height: 70px;
+    }
+    .info-box .info-box-icon {
+        width: 60px;
+        min-height: 70px;
+        font-size: 1.2rem;
+    }
+    .info-box .info-box-number {
+        font-size: 0.95rem;
+    }
+    
+    /* Hide more columns on mobile */
+    .table thead th:nth-child(5),
+    .table tbody td:nth-child(5), /* Periode */
+    .table thead th:nth-child(9),
+    .table tbody td:nth-child(9) /* Tunjangan */ {
+        display: none;
+    }
+    
+    .table thead th,
+    .table tbody td {
+        font-size: 0.65rem;
+        padding: 5px 3px;
+    }
+    
+    .employee-avatar {
+        width: 30px;
+        height: 30px;
+        font-size: 0.65rem;
+    }
+    
+    .employee-details .name {
+        font-size: 0.7rem;
+    }
+    
+    .employee-details .meta,
+    .employee-details .phone {
+        font-size: 0.6rem;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Hide even more columns on small mobile */
+    .table thead th:nth-child(6),
+    .table tbody td:nth-child(6), /* Gaji Pokok */
+    .table thead th:nth-child(7),
+    .table tbody td:nth-child(7) /* Bonus */ {
+        display: none;
+    }
+    
+    .fuel-cell .fuel-asli,
+    .fuel-cell .fuel-badge {
+        display: none;
+    }
+    
+    .fuel-cell .fuel-metode {
+        display: block;
+        margin-top: 2px;
+    }
+}
+
+/* ============================================
+ * PRINT STYLES
+ * ============================================ */
+
+@media print {
+    .bulk-action-bar,
+    .filter-card,
+    .btn-group-action,
+    .content-header .btn,
+    .card-tools {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .table thead th,
+    .table tbody td {
+        font-size: 9pt;
+        padding: 4px 6px;
+    }
+    
+    .fuel-cell .fuel-slip {
+        color: #000;
+    }
+    
+    .fuel-cell .fuel-asli {
+        display: none;
+    }
+    
+    .fuel-cell .fuel-badge {
+        display: none;
+    }
+}
+
+/* ============================================
+ * ANIMATIONS
+ * ============================================ */
+
+.fuel-cell {
+    transition: all 0.2s ease;
+}
+
+.fuel-cell:hover {
+    background-color: #e3f2fd;
+    border-radius: 3px;
+}
+
+.info-box-fuel:hover {
+    box-shadow: 0 2px 8px rgba(23, 162, 184, 0.2);
+}

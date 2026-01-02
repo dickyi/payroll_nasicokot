@@ -1,0 +1,312 @@
+/**
+ * Kehadiran Rekap Page Styles
+ * Path: assets/css/custom/kehadiran/rekap.css
+ * Version: 2.0
+ */
+
+/* =============================================
+   INFO BOX COMPONENTS
+   ============================================= */
+.info-box {
+    display: flex;
+    padding: 10px;
+    border-radius: 4px;
+    min-height: 80px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.info-box-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    width: 70px;
+    border-radius: 4px;
+}
+
+.info-box-content {
+    padding: 5px 10px;
+    flex: 1;
+}
+
+.info-box-text {
+    display: block;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.info-box-number {
+    display: block;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.progress-description {
+    display: block;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+/* =============================================
+   SMALL BOX COMPONENTS
+   ============================================= */
+.small-box {
+    border-radius: 4px;
+    position: relative;
+    display: block;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.small-box > .inner {
+    padding: 10px 15px;
+}
+
+.small-box > .inner h3 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
+    color: white;
+}
+
+.small-box > .inner h3 small {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.small-box > .inner p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.small-box > .icon {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 50px;
+    opacity: 0.2;
+    color: white;
+}
+
+.small-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* =============================================
+   BACKGROUND GRADIENT COLORS
+   ============================================= */
+.bg-success,
+.bg-gradient-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+}
+
+.bg-primary,
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #007bff 0%, #6610f2 100%) !important;
+}
+
+.bg-warning,
+.bg-gradient-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%) !important;
+}
+
+.bg-danger,
+.bg-gradient-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #e83e8c 100%) !important;
+}
+
+.bg-info,
+.bg-gradient-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #20c997 100%) !important;
+}
+
+.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+/* =============================================
+   TABLE STYLING
+   ============================================= */
+.table th {
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+}
+
+.align-middle {
+    vertical-align: middle !important;
+}
+
+.table thead th {
+    border-bottom: 2px solid #dee2e6;
+}
+
+#rekapTable thead th {
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+#rekapTable tbody td {
+    vertical-align: middle;
+}
+
+/* =============================================
+   CARD STYLING
+   ============================================= */
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-primary.card-outline {
+    border-top-color: #007bff;
+}
+
+.card-warning.card-outline {
+    border-top-color: #ffc107;
+}
+
+/* =============================================
+   BADGE STYLING
+   ============================================= */
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+/* =============================================
+   BUTTON STYLING
+   ============================================= */
+.btn-xs {
+    padding: 2px 6px;
+    font-size: 11px;
+}
+
+/* =============================================
+   CHART CONTAINER
+   ============================================= */
+#chartKehadiran,
+#chartOmsetLapak {
+    max-height: 250px;
+}
+
+/* =============================================
+   EMPTY STATE
+   ============================================= */
+.empty-state-icon {
+    font-size: 3rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+/* =============================================
+   DATATABLE OVERRIDE
+   ============================================= */
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 1rem;
+}
+
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 1rem;
+}
+
+/* =============================================
+   RESPONSIVE STYLES
+   ============================================= */
+@media (max-width: 992px) {
+    .small-box > .inner h3 {
+        font-size: 22px;
+    }
+    
+    .small-box > .icon {
+        font-size: 40px;
+    }
+    
+    .info-box {
+        min-height: 70px;
+    }
+    
+    .info-box-icon {
+        width: 60px;
+        font-size: 28px;
+    }
+    
+    .info-box-number {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-md-2 {
+        width: 50%;
+    }
+    
+    .table-responsive {
+        font-size: 12px;
+    }
+    
+    .badge {
+        padding: 3px 6px;
+        font-size: 10px;
+    }
+    
+    #formFilter .btn-group {
+        flex-direction: column;
+    }
+    
+    #formFilter .btn-group .btn {
+        border-radius: 4px;
+        margin-bottom: 0.25rem;
+    }
+}
+
+/* =============================================
+   PRINT STYLES
+   ============================================= */
+@media print {
+    .btn,
+    .card-tools,
+    .breadcrumb,
+    .alert,
+    form,
+    .dataTables_wrapper .dataTables_length,
+    .dataTables_wrapper .dataTables_filter,
+    .dataTables_wrapper .dataTables_paginate {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .table {
+        font-size: 10px;
+    }
+    
+    .small-box,
+    .info-box {
+        break-inside: avoid;
+    }
+}

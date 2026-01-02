@@ -1,0 +1,498 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/uang_bersih_alat/index.css
+ * Stylesheet untuk halaman Uang Bersih Alat Index
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   SMALL BOX STYLING
+   ============================================ */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.small-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.small-box > .inner {
+    padding: 10px;
+}
+
+.small-box > .inner h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.small-box > .inner p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.small-box .icon {
+    color: rgba(0,0,0,.15);
+    z-index: 0;
+}
+
+.small-box .icon > i {
+    font-size: 70px;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    transition: transform .3s linear;
+}
+
+.small-box:hover .icon > i {
+    transform: scale(1.1);
+}
+
+.small-box-footer {
+    background-color: rgba(0,0,0,.1);
+    color: rgba(255,255,255,.8);
+    display: block;
+    padding: 3px 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.small-box-footer:hover {
+    background-color: rgba(0,0,0,.15);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Small box colors */
+.small-box.bg-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    color: #fff;
+}
+
+.small-box.bg-success {
+    background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+    color: #fff;
+}
+
+.small-box.bg-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #d39e00 100%);
+    color: #212529;
+}
+
+.small-box.bg-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #bd2130 100%);
+    color: #fff;
+}
+
+/* ============================================
+   INFO BOX STYLING
+   ============================================ */
+.info-box {
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    border-radius: 0.5rem;
+    display: flex;
+    margin-bottom: 1rem;
+    min-height: 80px;
+    padding: 0.5rem;
+    position: relative;
+}
+
+.info-box .info-box-icon {
+    border-radius: 0.25rem;
+    align-items: center;
+    display: flex;
+    font-size: 1.875rem;
+    justify-content: center;
+    text-align: center;
+    width: 70px;
+}
+
+.info-box .info-box-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.8;
+    padding: 0 10px;
+}
+
+.info-box .info-box-text {
+    font-size: 0.875rem;
+}
+
+.info-box .info-box-number {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Info box gradients */
+.info-box.bg-gradient-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: #fff;
+}
+
+.info-box.bg-gradient-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #6610f2 100%);
+    color: #fff;
+}
+
+.info-box.bg-gradient-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%);
+    color: #212529;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+    border-left: 4px solid #17a2b8;
+}
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-primary {
+    border-top-color: #007bff;
+}
+
+.card-tools .badge {
+    font-size: 0.85rem;
+    padding: 0.35em 0.65em;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+#dataTable {
+    width: 100% !important;
+}
+
+#dataTable tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05) !important;
+}
+
+#dataTable a {
+    text-decoration: none;
+}
+
+#dataTable a:hover {
+    text-decoration: underline;
+}
+
+/* Custom table header gradient */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+}
+
+thead.bg-gradient-primary th {
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* Table footer */
+tfoot tr {
+    background-color: #f8f9fa !important;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-primary { background-color: #007bff; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #212529; }
+.badge-secondary { background-color: #6c757d; color: #fff; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-danger { background-color: #dc3545; color: #fff; }
+.badge-light { background-color: #f8f9fa; color: #212529; border: 1px solid #dee2e6; }
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn-group-sm > .btn,
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-outline-success {
+    color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-outline-success:hover {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-outline-dark {
+    color: #343a40;
+    border-color: #343a40;
+}
+
+.btn-danger:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-control-sm {
+    height: calc(1.8125rem + 2px);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.25rem;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   DROPDOWN STYLING
+   ============================================ */
+.dropdown-item {
+    padding: 0.5rem 1rem;
+}
+
+.dropdown-item i {
+    width: 20px;
+    text-align: center;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 0;
+}
+
+/* ============================================
+   MODAL STYLING
+   ============================================ */
+#deleteModal .modal-header {
+    border-bottom: none;
+}
+
+#deleteModal .modal-footer {
+    border-top: none;
+}
+
+#deleteModal .fa-trash-alt {
+    opacity: 0.7;
+}
+
+.modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-backdrop.show {
+    opacity: 0.5;
+}
+
+/* ============================================
+   EMPTY STATE STYLING
+   ============================================ */
+.empty-state {
+    padding: 3rem 1rem;
+}
+
+.fa-inbox {
+    opacity: 0.3;
+}
+
+/* ============================================
+   MONEY AMOUNT STYLING
+   ============================================ */
+.text-success strong {
+    letter-spacing: 0.5px;
+}
+
+/* ============================================
+   CARD FOOTER
+   ============================================ */
+.card-footer {
+    background-color: rgba(0,0,0,0.03);
+    border-top: 1px solid rgba(0,0,0,0.125);
+}
+
+/* ============================================
+   SELECT2 FIX
+   ============================================ */
+.select2-container--bootstrap4 .select2-selection--single {
+    height: calc(1.8125rem + 2px) !important;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: calc(1.8125rem) !important;
+}
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+hr.my-3 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+/* ============================================
+   CODE STYLING
+   ============================================ */
+code {
+    padding: 0.2em 0.4em;
+    font-size: 87.5%;
+    color: #e83e8c;
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+}
+
+/* ============================================
+   DATATABLE STYLING
+   ============================================ */
+.dataTables_wrapper .dataTables_length select {
+    padding: 0.25rem 0.5rem;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.25rem 0.5rem;
+    margin: 0 2px;
+    border-radius: 0.25rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #007bff !important;
+    color: #fff !important;
+    border-color: #007bff !important;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .small-box > .inner h3 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-group {
+        margin-bottom: 5px;
+    }
+    
+    .card-tools .badge {
+        display: none;
+    }
+    
+    .small-box > .inner h3 {
+        font-size: 1.5rem;
+    }
+    
+    .small-box .icon > i {
+        font-size: 50px;
+    }
+    
+    .float-right {
+        float: none !important;
+        display: block;
+        margin-top: 10px;
+    }
+    
+    .info-box {
+        min-height: 70px;
+    }
+    
+    .info-box .info-box-icon {
+        width: 50px;
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .small-box > .inner {
+        padding: 8px;
+    }
+    
+    .small-box > .inner h3 {
+        font-size: 1.25rem;
+    }
+    
+    .small-box > .inner p {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}

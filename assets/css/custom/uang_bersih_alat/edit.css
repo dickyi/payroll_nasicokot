@@ -1,0 +1,367 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/uang_bersih_alat/edit.css
+ * Stylesheet untuk halaman Edit Uang Bersih Alat
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-warning {
+    border-top-color: #ffc107;
+}
+
+.card-outline.card-info {
+    border-top-color: #17a2b8;
+}
+
+.card-outline.card-secondary {
+    border-top-color: #6c757d;
+}
+
+.card-outline.card-danger {
+    border-top-color: #dc3545;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+}
+
+.card-footer {
+    background-color: rgba(0, 0, 0, 0.03);
+    padding: 1rem 1.25rem;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    padding: 0.375rem 0.75rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* ============================================
+   SELECT2 STYLING
+   ============================================ */
+.select2-container--default .select2-selection--single {
+    height: calc(2.25rem + 2px);
+    padding: 0.375rem 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: calc(2.25rem + 2px);
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 1.5;
+    padding-left: 0;
+}
+
+.select2-container--bootstrap4 .select2-selection--single {
+    height: calc(2.25rem + 2px) !important;
+}
+
+/* ============================================
+   INPUT GROUP STYLING
+   ============================================ */
+.input-group-text {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+}
+
+.input-group-prepend .input-group-text {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.input-group .form-control {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* ============================================
+   QUICK NOMINAL BUTTONS
+   ============================================ */
+.btn-nominal {
+    min-width: 60px;
+    transition: all 0.2s ease;
+}
+
+.btn-nominal:hover {
+    transform: translateY(-1px);
+}
+
+.btn-nominal.active {
+    background-color: #007bff !important;
+    color: white !important;
+    border-color: #007bff !important;
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.3);
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+}
+
+.btn-default {
+    background-color: #f8f9fa;
+    border-color: #ddd;
+    color: #333;
+}
+
+.btn-default:hover {
+    background-color: #e9ecef;
+    border-color: #ccc;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: #fff;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-dismissible .close {
+    padding: 0.75rem 1.25rem;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table-sm td,
+.table-sm th {
+    padding: 0.5rem;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+    font-size: 0.75rem;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* ============================================
+   CONTENT HEADER
+   ============================================ */
+.content-header {
+    padding: 15px 0.5rem;
+}
+
+.content-header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+/* ============================================
+   BREADCRUMB STYLING
+   ============================================ */
+.breadcrumb {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+}
+
+/* ============================================
+   SIDEBAR CARDS
+   ============================================ */
+.card-body.p-0 .table {
+    margin-bottom: 0;
+}
+
+.card-body ul {
+    list-style-type: disc;
+}
+
+.card-body ul li {
+    margin-bottom: 0.5rem;
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-muted { color: #6c757d !important; }
+
+/* ============================================
+   ICON SPACING
+   ============================================ */
+.mr-1 { margin-right: 0.25rem !important; }
+.mr-2 { margin-right: 0.5rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.pl-3 { padding-left: 1rem !important; }
+
+/* ============================================
+   FLEX UTILITIES
+   ============================================ */
+.d-flex {
+    display: flex !important;
+}
+
+.flex-wrap {
+    flex-wrap: wrap !important;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-lg-8 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .breadcrumb {
+        display: none;
+    }
+    
+    .btn-nominal {
+        min-width: 50px;
+        padding: 0.25rem 0.4rem;
+        font-size: 0.8rem;
+    }
+    
+    .card-footer .row .col-6 {
+        margin-bottom: 0.5rem;
+    }
+    
+    .card-footer .row .col-6:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .btn-group.d-flex {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .btn-nominal {
+        flex: 0 0 auto;
+    }
+}

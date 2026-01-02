@@ -1,0 +1,662 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/lapak/ranking.css
+ * Stylesheet untuk halaman Ranking Lapak
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CALLOUT STYLING
+   ============================================ */
+.callout-warning {
+    background-color: #fff8e6;
+    border-left: 5px solid #ffc107;
+    padding: 15px 20px;
+    border-radius: 0.25rem;
+}
+
+.callout-warning h4 {
+    margin-bottom: 0.25rem;
+}
+
+/* ============================================
+   PODIUM STYLING
+   ============================================ */
+.podium-card {
+    padding: 20px 10px;
+    position: relative;
+}
+
+.podium-crown {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { 
+        transform: translateX(-50%) translateY(0); 
+    }
+    50% { 
+        transform: translateX(-50%) translateY(-10px); 
+    }
+}
+
+.podium-medal {
+    margin-bottom: 10px;
+}
+
+.podium-rank {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+
+.podium-name {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.podium-stats {
+    margin-bottom: 15px;
+}
+
+.podium-base {
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.podium-base-gold {
+    background: linear-gradient(90deg, #ffd700, #ffec8b, #ffd700);
+    height: 12px;
+}
+
+.podium-base-silver {
+    background: linear-gradient(90deg, #c0c0c0, #e8e8e8, #c0c0c0);
+}
+
+.podium-base-bronze {
+    background: linear-gradient(90deg, #cd7f32, #daa06d, #cd7f32);
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+.text-orange {
+    color: #cd7f32 !important;
+}
+
+.text-warning {
+    color: #ffc107 !important;
+}
+
+.text-success {
+    color: #28a745 !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.text-info {
+    color: #17a2b8 !important;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+.text-white {
+    color: #fff !important;
+}
+
+.text-light {
+    color: #f8f9fa !important;
+}
+
+.text-dark {
+    color: #343a40 !important;
+}
+
+/* ============================================
+   SMALL BOX STYLING
+   ============================================ */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.small-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.small-box > .inner {
+    padding: 15px;
+}
+
+.small-box > .small-box-footer {
+    background-color: rgba(0,0,0,.1);
+    color: rgba(255,255,255,.8);
+    display: block;
+    padding: 5px 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+    font-size: 0.8rem;
+}
+
+.small-box > .small-box-footer:hover {
+    background-color: rgba(0,0,0,.15);
+    color: #fff;
+}
+
+.small-box .icon {
+    color: rgba(0,0,0,.15);
+    z-index: 0;
+}
+
+.small-box .icon > i {
+    font-size: 70px;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    transition: transform .3s linear;
+}
+
+.small-box:hover .icon > i {
+    transform: scale(1.1);
+}
+
+.small-box h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.small-box p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* Small box colors */
+.small-box.bg-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: #fff;
+}
+
+.small-box.bg-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #6610f2 100%);
+    color: #fff;
+}
+
+.small-box.bg-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #fd7e14 100%);
+    color: #212529;
+}
+
+.small-box.bg-primary {
+    background: linear-gradient(135deg, #007bff 0%, #6f42c1 100%);
+    color: #fff;
+}
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-warning {
+    border-top-color: #ffc107;
+}
+
+.card-outline.card-info {
+    border-top-color: #17a2b8;
+}
+
+.card-outline.card-success {
+    border-top-color: #28a745;
+}
+
+.card-outline.card-secondary {
+    border-top-color: #6c757d;
+}
+
+.card-outline.card-dark {
+    border-top-color: #343a40;
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(135deg, #343a40 0%, #212529 100%);
+    color: #fff;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-rank {
+    font-size: 1rem;
+    padding: 0.5em 0.7em;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.badge-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.badge-light {
+    background-color: #f8f9fa;
+    color: #212529;
+    border: 1px solid #dee2e6;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.badge-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.table thead.bg-warning th {
+    color: #212529;
+    border-color: rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table a.text-dark:hover {
+    color: #007bff !important;
+    text-decoration: none;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0,0,0,0.02);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+
+/* ============================================
+   PROGRESS BAR
+   ============================================ */
+.progress-sm {
+    height: 8px;
+    border-radius: 4px;
+    background-color: #e9ecef;
+}
+
+.progress-bar {
+    border-radius: 4px;
+}
+
+.progress-bar.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.progress-bar.bg-success {
+    background-color: #28a745 !important;
+}
+
+/* ============================================
+   LIST GROUP
+   ============================================ */
+.list-group-flush .list-group-item {
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+}
+
+.list-group-item {
+    padding: 0.75rem 1rem;
+}
+
+.list-group-item-action {
+    transition: background-color 0.2s ease;
+}
+
+.list-group-item-action:hover {
+    background-color: #f8f9fa;
+    color: #007bff;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-tool {
+    background: transparent;
+    border: none;
+    color: #adb5bd;
+}
+
+.btn-tool:hover {
+    color: #495057;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-control-sm {
+    height: calc(1.8125rem + 2px);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.form-inline {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+}
+
+.form-inline .form-control {
+    display: inline-block;
+    width: auto;
+    vertical-align: middle;
+}
+
+/* ============================================
+   CARD FOOTER
+   ============================================ */
+.card-footer {
+    background-color: rgba(0,0,0,0.03);
+    border-top: 1px solid rgba(0,0,0,0.125);
+}
+
+.card-footer.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+/* ============================================
+   SPACING
+   ============================================ */
+.mb-0 { margin-bottom: 0 !important; }
+.mb-1 { margin-bottom: 0.25rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.mb-3 { margin-bottom: 1rem !important; }
+.mb-4 { margin-bottom: 1.5rem !important; }
+
+.mr-1 { margin-right: 0.25rem !important; }
+.mr-2 { margin-right: 0.5rem !important; }
+
+.ml-1 { margin-left: 0.25rem !important; }
+.ml-2 { margin-left: 0.5rem !important; }
+
+.mt-2 { margin-top: 0.5rem !important; }
+.mt-4 { margin-top: 1.5rem !important; }
+.mt-md-0 { margin-top: 0 !important; }
+
+.p-0 { padding: 0 !important; }
+.py-5 { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+
+/* ============================================
+   TEXT ALIGNMENT
+   ============================================ */
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+.text-left { text-align: left !important; }
+
+/* ============================================
+   FLEX UTILITIES
+   ============================================ */
+.d-flex {
+    display: flex !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+.justify-content-center {
+    justify-content: center !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+.align-items-end {
+    align-items: flex-end !important;
+}
+
+.flex-wrap {
+    flex-wrap: wrap !important;
+}
+
+/* ============================================
+   FONT WEIGHT
+   ============================================ */
+.font-weight-bold,
+strong {
+    font-weight: 700 !important;
+}
+
+/* ============================================
+   FONT SIZE
+   ============================================ */
+.h3 { font-size: 1.75rem; }
+.h4 { font-size: 1.5rem; }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-md-8 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 1rem;
+    }
+    
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .small-box h3 {
+        font-size: 1.5rem;
+    }
+    
+    .small-box .icon > i {
+        font-size: 50px;
+    }
+    
+    .podium-card {
+        padding: 10px 5px;
+    }
+    
+    .podium-rank {
+        font-size: 1.5rem;
+    }
+    
+    .podium-name {
+        font-size: 0.9rem;
+    }
+    
+    .podium-stats span {
+        font-size: 1rem !important;
+    }
+    
+    .podium-stats small {
+        font-size: 0.7rem !important;
+    }
+    
+    .callout-warning .d-flex {
+        flex-direction: column;
+    }
+    
+    .callout-warning .form-inline {
+        margin-top: 10px;
+    }
+    
+    .mt-md-0 {
+        margin-top: 0.5rem !important;
+    }
+    
+    .col-md-3 {
+        flex: 0 0 33.333%;
+        max-width: 33.333%;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .badge-rank {
+        font-size: 0.8rem;
+        padding: 0.3em 0.5em;
+    }
+}
+
+@media (max-width: 576px) {
+    .small-box h3 {
+        font-size: 1.25rem;
+    }
+    
+    .small-box p {
+        font-size: 0.875rem;
+    }
+    
+    .podium-crown i {
+        font-size: 1.25rem !important;
+    }
+    
+    .podium-medal i {
+        font-size: 2rem !important;
+    }
+    
+    .podium-rank {
+        font-size: 1.25rem;
+    }
+    
+    .podium-name {
+        font-size: 0.75rem;
+    }
+    
+    .podium-stats span {
+        font-size: 0.8rem !important;
+    }
+    
+    .form-inline {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .form-inline .form-control-sm {
+        width: 100%;
+        margin-bottom: 0.5rem;
+        margin-right: 0 !important;
+    }
+    
+    .form-inline .btn {
+        width: 100%;
+    }
+    
+    .order-0 { order: 0 !important; }
+    .order-1 { order: 1 !important; }
+    .order-2 { order: 2 !important; }
+}

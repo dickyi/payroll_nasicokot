@@ -1,0 +1,408 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/pinjaman/laporan.css
+ * Stylesheet untuk halaman Laporan Pinjaman
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    margin-bottom: 1rem;
+    border: 0;
+}
+
+.card-outline.card-primary {
+    border-top: 3px solid #007bff;
+}
+
+.card-warning {
+    border-top: 3px solid #ffc107;
+}
+
+.card-warning > .card-header {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: transparent;
+}
+
+.card-header .card-title {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-body.p-0 {
+    padding: 0;
+}
+
+/* ============================================
+   INFO BOX (Statistics Cards)
+   ============================================ */
+.info-box {
+    display: flex;
+    min-height: 100px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.25rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+}
+
+.info-box.bg-info {
+    background-color: #17a2b8 !important;
+    color: #fff;
+}
+
+.info-box.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529;
+}
+
+.info-box.bg-success {
+    background-color: #28a745 !important;
+    color: #fff;
+}
+
+.info-box.bg-danger {
+    background-color: #dc3545 !important;
+    color: #fff;
+}
+
+.info-box-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    font-size: 1.875rem;
+    border-radius: 0.25rem;
+}
+
+.info-box-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10px;
+    flex: 1;
+}
+
+.info-box-text {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 0.25rem;
+}
+
+.info-box-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.info-box .progress {
+    height: 3px;
+    margin: 5px 0;
+    background-color: rgba(0,0,0,0.2);
+}
+
+.info-box .progress-bar {
+    background-color: rgba(255,255,255,0.7);
+}
+
+.info-box .progress-description {
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+
+/* ============================================
+   FILTER FORM
+   ============================================ */
+.form-inline {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+}
+
+.form-inline label {
+    font-weight: 500;
+}
+
+.form-inline .form-control {
+    display: inline-block;
+    width: auto;
+    vertical-align: middle;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    padding: 0.75rem;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.075);
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.badge-light {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* ============================================
+   LIST GROUP (Pinjaman Aktif)
+   ============================================ */
+.list-group-flush {
+    border-radius: 0;
+}
+
+.list-group-item {
+    padding: 0.75rem 1.25rem;
+    border: 0;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+}
+
+.list-group-item:last-child {
+    border-bottom: 0;
+}
+
+.list-group-item a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.list-group-item a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.list-group-item .progress {
+    height: 5px;
+    border-radius: 0.25rem;
+    background-color: #e9ecef;
+}
+
+.list-group-item .progress-bar.bg-success {
+    background-color: #28a745 !important;
+}
+
+/* ============================================
+   CHART CONTAINER
+   ============================================ */
+#chartStatus {
+    max-height: 200px;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-primary { color: #007bff !important; }
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-warning { color: #ffc107 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-muted { color: #6c757d !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+/* ============================================
+   SCROLLABLE CONTAINER
+   ============================================ */
+.card-body[style*="max-height"] {
+    scrollbar-width: thin;
+    scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar {
+    width: 6px;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.card-body[style*="max-height"]::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* ============================================
+   DATATABLE CUSTOMIZATION
+   ============================================ */
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 1rem;
+}
+
+.dataTables_wrapper .dataTables_filter label {
+    font-weight: 500;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    padding: 0.25rem 0.5rem;
+    margin-left: 0.5rem;
+}
+
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 1rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.25rem 0.5rem;
+    margin: 0 2px;
+    border-radius: 0.25rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #007bff !important;
+    color: #fff !important;
+    border: 1px solid #007bff !important;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.text-center.text-muted .fa-check-circle {
+    opacity: 0.7;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-md-7,
+    .col-md-5 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .col-lg-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-lg-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .form-inline {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .form-inline label,
+    .form-inline .form-control,
+    .form-inline .btn {
+        margin-bottom: 0.5rem;
+        width: 100%;
+    }
+    
+    .form-inline .mr-2 {
+        margin-right: 0 !important;
+    }
+    
+    .info-box {
+        min-height: 80px;
+    }
+    
+    .info-box-icon {
+        width: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .info-box-number {
+        font-size: 1.2rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header .card-title {
+        font-size: 0.95rem;
+    }
+    
+    .info-box-text {
+        font-size: 0.75rem;
+    }
+    
+    .info-box-number {
+        font-size: 1rem;
+    }
+    
+    .list-group-item {
+        padding: 0.5rem 0.75rem;
+    }
+}

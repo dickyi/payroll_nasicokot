@@ -1,0 +1,484 @@
+/**
+ * Dashboard Super Admin CSS
+ * Path: assets/css/custom/dashboard/super_admin.css
+ */
+
+/* ========================================
+   SMALL BOX STYLING
+======================================== */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.small-box > .inner {
+    padding: 15px;
+}
+
+.small-box h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    white-space: nowrap;
+}
+
+.small-box p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.small-box .icon {
+    color: rgba(0,0,0,.15);
+    z-index: 0;
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    transition: transform .3s linear;
+}
+
+.small-box .icon i {
+    font-size: 70px;
+    opacity: 0.3;
+}
+
+.small-box:hover .icon i {
+    transform: scale(1.1);
+}
+
+.small-box > .small-box-footer {
+    background-color: rgba(0,0,0,.1);
+    color: rgba(255,255,255,.8);
+    display: block;
+    padding: 5px 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+    font-size: 0.875rem;
+}
+
+.small-box > .small-box-footer:hover {
+    background-color: rgba(0,0,0,.15);
+    color: #fff;
+}
+
+/* ========================================
+   INFO BOX STYLING
+======================================== */
+.info-box {
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    border-radius: 0.5rem;
+    background-color: #fff;
+    display: flex;
+    margin-bottom: 1rem;
+    min-height: 80px;
+    padding: 0.5rem;
+    position: relative;
+}
+
+.info-box .info-box-icon {
+    border-radius: 0.5rem;
+    align-items: center;
+    display: flex;
+    font-size: 1.875rem;
+    justify-content: center;
+    text-align: center;
+    width: 70px;
+}
+
+.info-box .info-box-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.8;
+    flex: 1;
+    padding: 0 10px;
+    overflow: hidden;
+}
+
+.info-box .info-box-text {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.875rem;
+}
+
+.info-box .info-box-number {
+    display: block;
+    font-weight: 700;
+    font-size: 1.25rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.info-box .progress {
+    background-color: rgba(0,0,0,.125);
+    height: 2px;
+    margin: 5px 0;
+}
+
+.info-box .progress .progress-bar {
+    background-color: #fff;
+}
+
+/* ========================================
+   DESCRIPTION BLOCK
+======================================== */
+.description-block {
+    padding: 10px 0;
+}
+
+.description-block > .description-header {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+
+.description-block > .description-text {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    display: block;
+}
+
+.description-block.border-right {
+    border-right: 1px solid rgba(0,0,0,.125);
+}
+
+/* ========================================
+   BUTTON APP STYLING
+======================================== */
+.btn-app {
+    border-radius: 5px;
+    position: relative;
+    padding: 15px 5px;
+    margin: 0;
+    min-width: 80px;
+    height: auto;
+    text-align: center;
+    color: #fff;
+    border: none;
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-app > i {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.btn-app:hover {
+    opacity: 0.9;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,.2);
+}
+
+.btn-app:active {
+    transform: translateY(0);
+}
+
+/* ========================================
+   PROGRESS BAR
+======================================== */
+.progress-xs {
+    height: 5px;
+}
+
+.progress-sm {
+    height: 10px;
+}
+
+/* ========================================
+   CARD ENHANCEMENTS
+======================================== */
+.card {
+    margin-bottom: 1rem;
+}
+
+.card.card-outline {
+    border-top: 3px solid;
+}
+
+.card.card-outline.card-primary {
+    border-top-color: #007bff;
+}
+
+.card.card-outline.card-success {
+    border-top-color: #28a745;
+}
+
+.card.card-outline.card-warning {
+    border-top-color: #ffc107;
+}
+
+.card.card-outline.card-danger {
+    border-top-color: #dc3545;
+}
+
+.card.card-outline.card-info {
+    border-top-color: #17a2b8;
+}
+
+.card.card-outline.card-secondary {
+    border-top-color: #6c757d;
+}
+
+.card-header {
+    border-bottom: 1px solid rgba(0,0,0,.125);
+}
+
+.card-header .card-title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.card-footer {
+    background-color: rgba(0,0,0,.03);
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* ========================================
+   LIST GROUP ENHANCEMENTS
+======================================== */
+.list-group-flush .list-group-item {
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+}
+
+.list-group-flush .list-group-item:first-child {
+    border-top: 0;
+}
+
+.list-group-flush .list-group-item:last-child {
+    border-bottom: 0;
+}
+
+/* ========================================
+   TABLE ENHANCEMENTS
+======================================== */
+.table-sm td,
+.table-sm th {
+    padding: 0.5rem;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0,0,0,.02);
+}
+
+/* ========================================
+   BADGE ENHANCEMENTS
+======================================== */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+/* ========================================
+   CHART CONTAINER
+======================================== */
+.chart-container {
+    position: relative;
+    margin: auto;
+}
+
+/* ========================================
+   ALERT ENHANCEMENTS
+======================================== */
+.alert {
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.alert-dismissible .close {
+    padding: 0.5rem 1rem;
+}
+
+/* ========================================
+   SCROLLABLE CONTENT
+======================================== */
+.scrollable-content {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.scrollable-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scrollable-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.scrollable-content::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.scrollable-content::-webkit-scrollbar-thumb:hover {
+    background: #a1a1a1;
+}
+
+/* ========================================
+   GRADIENT BACKGROUNDS
+======================================== */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%) !important;
+    color: #fff;
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%) !important;
+    color: #fff;
+}
+
+.bg-gradient-info {
+    background: linear-gradient(135deg, #17a2b8 0%, #117a8b 100%) !important;
+    color: #fff;
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(135deg, #ffc107 0%, #d39e00 100%) !important;
+    color: #212529;
+}
+
+.bg-gradient-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #bd2130 100%) !important;
+    color: #fff;
+}
+
+.bg-gradient-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #545b62 100%) !important;
+    color: #fff;
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.small-box,
+.info-box,
+.card {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* ========================================
+   RESPONSIVE ADJUSTMENTS
+======================================== */
+@media (max-width: 768px) {
+    .small-box h3 {
+        font-size: 1.5rem;
+    }
+    
+    .small-box .icon i {
+        font-size: 50px;
+    }
+    
+    .description-block > .description-header {
+        font-size: 1.25rem;
+    }
+    
+    .btn-app {
+        padding: 10px 5px;
+        font-size: 11px;
+    }
+    
+    .btn-app > i {
+        font-size: 18px;
+    }
+    
+    .info-box .info-box-number {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .description-block.border-right {
+        border-right: none;
+        border-bottom: 1px solid rgba(0,0,0,.125);
+    }
+    
+    .small-box h3 {
+        font-size: 1.25rem;
+    }
+}
+
+/* ========================================
+   NOTIFICATION COUNTER
+======================================== */
+.notification-counter {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #dc3545;
+    color: #fff;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+.empty-state {
+    text-align: center;
+    padding: 2rem;
+    color: #6c757d;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    margin: 0;
+}
+
+/* ========================================
+   RANK BADGES
+======================================== */
+.rank-badge {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.rank-badge.gold {
+    background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%);
+    color: #fff;
+}
+
+.rank-badge.silver {
+    background: linear-gradient(135deg, #c0c0c0 0%, #a0a0a0 100%);
+    color: #fff;
+}
+
+.rank-badge.bronze {
+    background: linear-gradient(135deg, #cd7f32 0%, #a56528 100%);
+    color: #fff;
+}

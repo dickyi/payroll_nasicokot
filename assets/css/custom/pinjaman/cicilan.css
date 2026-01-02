@@ -1,0 +1,431 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/pinjaman/cicilan.css
+ * Stylesheet untuk halaman Daftar Cicilan Pinjaman
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    margin-bottom: 1rem;
+    border: 0;
+}
+
+.card-outline.card-primary {
+    border-top: 3px solid #007bff;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: transparent;
+}
+
+.card-header .card-title {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.card-header .card-tools {
+    float: right;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+/* ============================================
+   FILTER FORM
+   ============================================ */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    height: calc(2.25rem + 2px);
+    padding: 0.375rem 0.75rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+/* ============================================
+   TOTAL CICILAN ALERT
+   ============================================ */
+.alert-info.py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+.alert-info .h5 {
+    color: #0c5460;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* ============================================
+   QUICK NAVIGATION BUTTONS
+   ============================================ */
+.btn-group .btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-group .btn-outline-secondary:hover {
+    color: #fff;
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-group .btn-primary[disabled] {
+    background-color: #007bff;
+    border-color: #007bff;
+    opacity: 1;
+    cursor: default;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    padding: 0.75rem;
+}
+
+.table thead.bg-info {
+    background-color: #17a2b8 !important;
+}
+
+.table thead.bg-info th {
+    color: #fff;
+    border-color: rgba(255,255,255,0.2);
+    font-weight: 600;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.075);
+}
+
+.table tfoot.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.table tfoot th {
+    font-weight: 600;
+}
+
+.table tfoot .h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+/* Cicilan badge */
+.table .badge-info {
+    font-size: 0.9em;
+}
+
+/* ============================================
+   INFO BOX (Summary Cards)
+   ============================================ */
+.info-box {
+    display: flex;
+    min-height: 80px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.25rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+}
+
+.info-box.bg-info {
+    background-color: #17a2b8 !important;
+    color: #fff;
+}
+
+.info-box.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529;
+}
+
+.info-box.bg-success {
+    background-color: #28a745 !important;
+    color: #fff;
+}
+
+.info-box-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    font-size: 1.875rem;
+    border-radius: 0.25rem;
+}
+
+.info-box-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10px;
+    flex: 1;
+}
+
+.info-box-text {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.info-box-number {
+    font-size: 1.25rem;
+    font-weight: 700;
+    display: block;
+}
+
+/* ============================================
+   CALLOUT
+   ============================================ */
+.callout {
+    border-radius: 0.25rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 5px solid #e9ecef;
+    background-color: #fff;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+}
+
+.callout.callout-info {
+    border-left-color: #17a2b8;
+}
+
+.callout h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.callout p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: #fff;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-primary { color: #007bff !important; }
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-muted { color: #6c757d !important; }
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+/* ============================================
+   LINK STYLING
+   ============================================ */
+a.text-primary {
+    text-decoration: none;
+}
+
+a.text-primary:hover {
+    color: #0056b3 !important;
+    text-decoration: underline;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.table tbody td.text-center.text-muted {
+    padding: 2rem 1rem;
+}
+
+.table tbody .fa-check-circle.fa-3x {
+    font-size: 3rem;
+    opacity: 0.7;
+}
+
+/* ============================================
+   KARYAWAN INFO
+   ============================================ */
+.table td .fa-store {
+    font-size: 0.8em;
+}
+
+/* ============================================
+   CICILAN TERAKHIR BADGE
+   ============================================ */
+.table td .fa-flag-checkered {
+    color: #28a745;
+}
+
+/* ============================================
+   DATATABLE SEARCH
+   ============================================ */
+.dataTables_filter {
+    margin-bottom: 1rem;
+}
+
+.dataTables_filter label {
+    font-weight: 500;
+}
+
+.dataTables_filter input {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    padding: 0.25rem 0.5rem;
+    margin-left: 0.5rem;
+}
+
+.dataTables_filter input:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-md-3,
+    .col-md-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-md-3,
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .btn-group .btn {
+        flex: 1;
+        min-width: 100px;
+    }
+    
+    .card-header .card-tools {
+        float: none;
+        display: block;
+        margin-top: 0.5rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .info-box {
+        min-height: 60px;
+    }
+    
+    .info-box-icon {
+        width: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .info-box-number {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header .card-title {
+        font-size: 0.95rem;
+    }
+    
+    .btn-group .btn {
+        font-size: 0.75rem;
+        padding: 0.2rem 0.4rem;
+    }
+    
+    .callout {
+        padding: 0.75rem;
+    }
+    
+    .callout h5 {
+        font-size: 0.9rem;
+    }
+    
+    .callout p {
+        font-size: 0.8rem;
+    }
+}

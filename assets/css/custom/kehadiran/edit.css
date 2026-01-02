@@ -1,0 +1,421 @@
+/**
+ * Kehadiran Edit Page Styles
+ * Path: assets/css/custom/kehadiran/edit.css
+ * Version: 2.0
+ */
+
+/* =============================================
+   SELECT2 STYLING
+   ============================================= */
+.select2-container--bootstrap4 .select2-selection--single {
+    height: calc(1.5em + 0.75rem + 2px) !important;
+}
+
+.select2-container {
+    width: 100% !important;
+}
+
+/* =============================================
+   INFO PANEL
+   ============================================= */
+#infoKaryawan {
+    border-left: 4px solid #ffc107;
+}
+
+#infoKaryawan .card-body {
+    padding: 0.75rem 1rem;
+}
+
+#infoKaryawan .font-weight-bold {
+    font-size: 0.95rem;
+}
+
+#infoKaryawan .h5 {
+    font-size: 1.1rem;
+    color: #343a40;
+}
+
+/* =============================================
+   SECTION KERJA STYLING
+   ============================================= */
+#sectionKerja {
+    border-color: #28a745 !important;
+    background-color: #f8fff8 !important;
+}
+
+#sectionKerja h5,
+#sectionKerja h6 {
+    margin-bottom: 1rem;
+}
+
+#sectionKerja hr {
+    border-color: #c3e6cb;
+}
+
+/* =============================================
+   LAPAK TABLE
+   ============================================= */
+#tableLapakKaryawan .btn-pilih-lapak {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+#tableLapakKaryawan td {
+    vertical-align: middle;
+}
+
+#tableLapakKaryawan tr.selected {
+    background-color: #d4edda !important;
+}
+
+#tableLapakKaryawan tr.table-success {
+    background-color: rgba(40, 167, 69, 0.15);
+}
+
+#tableLapakKaryawan tr.table-success.selected {
+    background-color: #c3e6cb !important;
+}
+
+/* =============================================
+   STATUS BADGES IN RADIO
+   ============================================= */
+.custom-control-label .badge {
+    font-size: 0.85rem;
+    padding: 0.35em 0.65em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.custom-control-label .badge:hover {
+    opacity: 0.85;
+}
+
+.custom-control-input:checked + .custom-control-label .badge {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Specific status badge styles when checked */
+.custom-control-input:checked + .custom-control-label .badge.badge-success {
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-primary {
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-secondary {
+    box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-warning {
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-info {
+    box-shadow: 0 0 0 3px rgba(23, 162, 184, 0.35);
+}
+
+.custom-control-input:checked + .custom-control-label .badge.badge-danger {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.35);
+}
+
+/* =============================================
+   OMSET INPUT
+   ============================================= */
+#omset_harian {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+#omset_harian:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* =============================================
+   CALLOUT COMPONENTS
+   ============================================= */
+.callout {
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid #17a2b8;
+    background: #f8f9fa;
+}
+
+.callout-info {
+    border-left-color: #17a2b8;
+}
+
+.callout-success {
+    border-left-color: #28a745;
+}
+
+.callout-warning {
+    border-left-color: #ffc107;
+}
+
+.callout h6 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.callout.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+/* =============================================
+   LOADING STATE
+   ============================================= */
+.btn-loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-loading .fa-spinner {
+    margin-right: 0.5rem;
+}
+
+/* =============================================
+   CARD STYLING
+   ============================================= */
+.card-warning.card-outline {
+    border-top-color: #ffc107;
+}
+
+.card-secondary.card-outline {
+    border-top-color: #6c757d;
+}
+
+.card-success.card-outline {
+    border-top-color: #28a745;
+}
+
+.card-info.card-outline {
+    border-top-color: #17a2b8;
+}
+
+/* =============================================
+   DATA TERCATAT TABLE
+   ============================================= */
+.card-secondary .table-borderless td {
+    padding: 0.5rem 0.75rem;
+    border: none;
+}
+
+.card-secondary .table-borderless td:first-child {
+    color: #6c757d;
+}
+
+.card-secondary .table-borderless tr.border-top td {
+    border-top: 1px solid #dee2e6 !important;
+    padding-top: 0.75rem;
+}
+
+/* =============================================
+   TARGET BONUS TABLE
+   ============================================= */
+.card-success .table-sm td {
+    padding: 0.5rem;
+    vertical-align: middle;
+}
+
+.card-success .fa-medal {
+    margin-right: 0.25rem;
+}
+
+/* =============================================
+   QUICK LINKS SIDEBAR
+   ============================================= */
+.card-info .btn-block {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.card-info .btn-block i {
+    width: 20px;
+    margin-right: 0.5rem;
+}
+
+/* =============================================
+   FORM VALIDATION
+   ============================================= */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: #dc3545;
+}
+
+.was-validated .custom-control-input:invalid ~ .custom-control-label::before,
+.custom-control-input.is-invalid ~ .custom-control-label::before {
+    border-color: #dc3545;
+}
+
+/* =============================================
+   KETERANGAN CHARACTER COUNT
+   ============================================= */
+#keteranganCount {
+    font-weight: bold;
+}
+
+/* =============================================
+   INPUT GROUP STYLING
+   ============================================= */
+.input-group-text {
+    background-color: #e9ecef;
+    font-weight: 500;
+}
+
+.input-group .form-control-lg {
+    font-size: 1.1rem;
+}
+
+/* =============================================
+   TIME INPUT STYLING
+   ============================================= */
+input[type="time"] {
+    padding-right: 0.5rem;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}
+
+/* =============================================
+   ALERT ANIMATION
+   ============================================= */
+.alert.fade.show {
+    animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* =============================================
+   DELETE BUTTON STYLING
+   ============================================= */
+#btnDelete {
+    transition: all 0.2s ease;
+}
+
+#btnDelete:hover {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+/* =============================================
+   BREADCRUMB STYLING
+   ============================================= */
+.breadcrumb-item a {
+    color: #007bff;
+}
+
+.breadcrumb-item.active {
+    color: #6c757d;
+}
+
+/* =============================================
+   LIBUR MASSAL ALERT
+   ============================================= */
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.alert-info i {
+    margin-right: 0.5rem;
+}
+
+/* =============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================= */
+@media (max-width: 768px) {
+    .custom-control-inline-block {
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+    
+    #infoKaryawan .row > div {
+        margin-bottom: 0.5rem;
+    }
+    
+    #omset_harian {
+        font-size: 1rem;
+    }
+    
+    .card-info .btn-block {
+        font-size: 0.875rem;
+    }
+    
+    #tableLapakKaryawan {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    #sectionKerja {
+        padding: 1rem !important;
+    }
+    
+    #sectionKerja .row .col-md-6,
+    #sectionKerja .row .col-md-7,
+    #sectionKerja .row .col-md-5 {
+        margin-bottom: 1rem;
+    }
+    
+    .card-footer .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .card-footer .float-right {
+        float: none !important;
+    }
+    
+    .card-footer .mr-2 {
+        margin-right: 0 !important;
+    }
+    
+    #infoKaryawan .h5 {
+        font-size: 1rem;
+    }
+}
+
+/* =============================================
+   PRINT STYLES
+   ============================================= */
+@media print {
+    .btn,
+    .card-tools,
+    .breadcrumb,
+    .alert,
+    #cardLapakKaryawan,
+    .card-info {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .col-md-8 {
+        width: 100%;
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,480 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/pinjaman/tambah.css
+ * Stylesheet untuk halaman Tambah Pinjaman
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    margin-bottom: 1rem;
+}
+
+.card-primary {
+    border-top: 3px solid #007bff;
+}
+
+.card-primary > .card-header {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.card-outline.card-info {
+    border-top: 3px solid #17a2b8;
+}
+
+.card-outline.card-warning {
+    border-top: 3px solid #ffc107;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+}
+
+.card-header .card-title {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-footer {
+    padding: 0.75rem 1.25rem;
+    background-color: rgba(0,0,0,.03);
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    height: calc(2.25rem + 2px);
+    padding: 0.375rem 0.75rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: #e9ecef;
+}
+
+/* Input Group */
+.input-group-prepend .input-group-text {
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    border-right: 0;
+    font-weight: 500;
+}
+
+.input-group .form-control {
+    border-left: 0;
+}
+
+.input-group .form-control:focus {
+    border-left: 0;
+}
+
+/* Form Text */
+.form-text {
+    font-size: 0.875em;
+    margin-top: 0.25rem;
+}
+
+/* ============================================
+   SELECT2 STYLING
+   ============================================ */
+.select2-container--bootstrap4 .select2-selection {
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    min-height: calc(2.25rem + 2px);
+}
+
+.select2-container--bootstrap4 .select2-selection--single {
+    padding: 0.375rem 0.75rem;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: 1.5;
+    padding-left: 0;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__arrow {
+    height: calc(2.25rem);
+}
+
+.select2-container--bootstrap4.select2-container--focus .select2-selection {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.25rem;
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid transparent;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-dismissible {
+    padding-right: 3rem;
+}
+
+.alert-dismissible .close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0.75rem 1.25rem;
+    color: inherit;
+}
+
+/* ============================================
+   INFO KARYAWAN BOX
+   ============================================ */
+#info-karyawan {
+    border-left: 4px solid #17a2b8;
+}
+
+#info-karyawan strong {
+    color: #495057;
+}
+
+#info-karyawan .badge-warning {
+    font-size: 1rem;
+    padding: 0.35em 0.65em;
+}
+
+#info-karyawan .text-danger {
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+/* ============================================
+   INFO CICILAN BOX
+   ============================================ */
+#info-cicilan {
+    border-left: 4px solid #28a745;
+}
+
+#info-cicilan .h5 {
+    font-weight: 700;
+    color: #28a745;
+}
+
+/* ============================================
+   PREVIEW CONTAINER
+   ============================================ */
+#preview-container {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+#preview-container .table {
+    margin-bottom: 0;
+}
+
+#preview-container .table th,
+#preview-container .table td {
+    padding: 0.5rem;
+    vertical-align: middle;
+}
+
+#preview-container .table thead.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+#preview-container .table thead th {
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+}
+
+/* Empty State */
+#preview-container .text-muted {
+    color: #6c757d !important;
+}
+
+#preview-container .fa-info-circle {
+    color: #adb5bd;
+}
+
+/* ============================================
+   INFORMASI PENTING LIST
+   ============================================ */
+.card-outline.card-warning .card-body ul {
+    padding-left: 1.25rem;
+}
+
+.card-outline.card-warning .card-body ul li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+
+.card-outline.card-warning .card-body ul li:last-child {
+    margin-bottom: 0;
+}
+
+.card-outline.card-warning .card-body ul li strong {
+    color: #007bff;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+    padding: 0.375rem 0.75rem;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+}
+
+.btn-primary:disabled {
+    background-color: #007bff;
+    border-color: #007bff;
+    opacity: 0.65;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+.btn-outline-primary {
+    color: #007bff;
+    border-color: #007bff;
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+/* ============================================
+   MODAL STYLING
+   ============================================ */
+.modal-header.bg-info {
+    background-color: #17a2b8 !important;
+}
+
+.modal-header .modal-title {
+    font-weight: 600;
+}
+
+.modal-header .close {
+    opacity: 0.8;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+}
+
+.modal-body {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+/* ============================================
+   BREADCRUMB STYLING
+   ============================================ */
+.content-header {
+    padding: 15px 0.5rem;
+}
+
+.content-header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+.breadcrumb {
+    background: transparent;
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+    color: #6c757d;
+}
+
+.breadcrumb-item a {
+    color: #007bff;
+}
+
+.breadcrumb-item.active {
+    color: #6c757d;
+}
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+hr {
+    margin: 1rem 0;
+    border: 0;
+    border-top: 1px solid rgba(0,0,0,.1);
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+.text-white {
+    color: #fff !important;
+}
+
+/* ============================================
+   REQUIRED FIELD INDICATOR
+   ============================================ */
+label .text-danger {
+    font-weight: 700;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .col-md-7,
+    .col-md-5 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .col-md-7 {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .card-header .card-title {
+        font-size: 1rem;
+    }
+    
+    #info-karyawan .row > div {
+        margin-bottom: 0.5rem;
+    }
+    
+    #info-cicilan .row {
+        flex-direction: column;
+    }
+    
+    #info-cicilan .text-right {
+        text-align: left !important;
+        margin-top: 0.5rem;
+    }
+    
+    .card-footer .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .card-footer .btn:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .row .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+}

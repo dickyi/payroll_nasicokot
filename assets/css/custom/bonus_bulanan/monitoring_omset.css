@@ -1,0 +1,419 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/bonus_bulanan/monitoring_omset.css
+ * Stylesheet untuk halaman Monitoring Omset Karyawan
+ * VERSION: 2.1
+ * ============================================
+ */
+
+/* ============================================
+   AVATAR WRAPPER
+   ============================================ */
+.table .avatar-wrapper {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.table .avatar-wrapper img {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.table .avatar-wrapper .avatar-initials {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ============================================
+   AVATAR STATUS INDICATOR
+   ============================================ */
+.avatar-status-indicator {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    font-size: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.avatar-status-indicator.primary { background-color: #007bff; }
+.avatar-status-indicator.magang { background-color: #17a2b8; }
+.avatar-status-indicator.kontrak { background-color: #6f42c1; }
+.avatar-status-indicator.tetap { background-color: #28a745; }
+
+/* ============================================
+   STATUS KARYAWAN BADGE
+   ============================================ */
+.status-karyawan-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.status-karyawan-badge.tetap { background-color: #28a745; color: #fff; }
+.status-karyawan-badge.kontrak { background-color: #6f42c1; color: #fff; }
+.status-karyawan-badge.magang { background-color: #17a2b8; color: #fff; }
+
+/* ============================================
+   PRIMARY BADGE
+   ============================================ */
+.primary-badge {
+    display: inline-block;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 0.6rem;
+    font-weight: 700;
+}
+
+.primary-badge.yes { background-color: #007bff; color: #fff; }
+.primary-badge.no { background-color: #6c757d; color: #fff; }
+
+/* ============================================
+   PENUGASAN BADGE
+   ============================================ */
+.penugasan-badge {
+    display: inline-block;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 0.6rem;
+    font-weight: 600;
+}
+
+.penugasan-badge.tetap { background-color: #28a745; color: #fff; }
+.penugasan-badge.magang { background-color: #17a2b8; color: #fff; }
+.penugasan-badge.rotasi { background-color: #ffc107; color: #343a40; }
+.penugasan-badge.backup { background-color: #6c757d; color: #fff; }
+
+/* ============================================
+   TABLE MONITORING
+   ============================================ */
+#tableMonitoring {
+    table-layout: fixed;
+    width: 100%;
+}
+
+#tableMonitoring th:nth-child(1),
+#tableMonitoring td:nth-child(1) { width: 35px; }
+
+#tableMonitoring th:nth-child(2),
+#tableMonitoring td:nth-child(2) { width: 200px; }
+
+#tableMonitoring th:nth-child(3),
+#tableMonitoring td:nth-child(3) { width: 130px; }
+
+#tableMonitoring th:nth-child(4),
+#tableMonitoring td:nth-child(4) { width: 60px; }
+
+#tableMonitoring th:nth-child(5),
+#tableMonitoring td:nth-child(5) { width: 100px; }
+
+#tableMonitoring th:nth-child(6),
+#tableMonitoring td:nth-child(6) { width: 80px; }
+
+#tableMonitoring th:nth-child(7),
+#tableMonitoring td:nth-child(7) { width: 90px; }
+
+#tableMonitoring th:nth-child(8),
+#tableMonitoring td:nth-child(8) { width: 90px; }
+
+#tableMonitoring th:nth-child(9),
+#tableMonitoring td:nth-child(9) { width: 85px; }
+
+#tableMonitoring th:nth-child(10),
+#tableMonitoring td:nth-child(10) { width: 55px; }
+
+#tableMonitoring td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    vertical-align: middle !important;
+}
+
+#tableMonitoring td:nth-child(2),
+#tableMonitoring td:nth-child(3) {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+/* ============================================
+   PROGRESS WRAPPER
+   ============================================ */
+.progress-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.progress-wrapper .progress {
+    flex: 1;
+    height: 6px;
+    max-width: 60px;
+}
+
+/* ============================================
+   CARD LAPAK
+   ============================================ */
+.card-lapak {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-lapak:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ============================================
+   NAV PILLS CUSTOM
+   ============================================ */
+.nav-pills-custom .nav-link {
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+}
+
+.nav-pills-custom .nav-link.active {
+    background: linear-gradient(310deg, #2dce89 0%, #2dcecc 100%);
+}
+
+/* ============================================
+   BADGE LAPAK
+   ============================================ */
+.badge-lapak {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* ============================================
+   STATUS STAT CARD
+   ============================================ */
+.status-stat-card {
+    border-left: 4px solid;
+    transition: transform 0.2s;
+}
+
+.status-stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.status-stat-card.tetap { border-left-color: #28a745; }
+.status-stat-card.kontrak { border-left-color: #6f42c1; }
+.status-stat-card.magang { border-left-color: #17a2b8; }
+.status-stat-card.pj { border-left-color: #007bff; }
+.status-stat-card.pendamping { border-left-color: #6c757d; }
+
+/* ============================================
+   PURPLE COLOR
+   ============================================ */
+.bg-purple { background-color: #6f42c1 !important; }
+.text-purple { color: #6f42c1 !important; }
+.bg-gradient-purple { background: linear-gradient(310deg, #6f42c1 0%, #9f7aea 100%); }
+
+/* ============================================
+   PAGE HEADER
+   ============================================ */
+.bg-gradient-success {
+    background: linear-gradient(310deg, #2dce89 0%, #2dcecc 100%);
+}
+
+.shadow-success {
+    box-shadow: 0 4px 20px 0 rgba(45, 206, 137, 0.4);
+}
+
+.border-radius-lg {
+    border-radius: 0.75rem;
+}
+
+/* ============================================
+   ICON SHAPE
+   ============================================ */
+.icon-shape {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rounded-circle {
+    border-radius: 50% !important;
+}
+
+/* ============================================
+   GRADIENT BACKGROUNDS
+   ============================================ */
+.bg-gradient-primary {
+    background: linear-gradient(310deg, #5e72e4 0%, #825ee4 100%);
+}
+
+.bg-gradient-info {
+    background: linear-gradient(310deg, #1171ef 0%, #11cdef 100%);
+}
+
+.bg-gradient-warning {
+    background: linear-gradient(310deg, #f5365c 0%, #f56036 100%);
+}
+
+.bg-gradient-dark {
+    background: linear-gradient(310deg, #141727 0%, #3A416F 100%);
+}
+
+/* ============================================
+   SHADOW COLORS
+   ============================================ */
+.shadow-primary {
+    box-shadow: 0 4px 20px 0 rgba(94, 114, 228, 0.4);
+}
+
+.shadow-info {
+    box-shadow: 0 4px 20px 0 rgba(17, 113, 239, 0.4);
+}
+
+.shadow-warning {
+    box-shadow: 0 4px 20px 0 rgba(245, 54, 92, 0.4);
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+.text-uppercase { text-transform: uppercase; }
+.font-weight-bold { font-weight: 700; }
+.font-weight-bolder { font-weight: 800; }
+.text-sm { font-size: 0.875rem; }
+.text-xs { font-size: 0.75rem; }
+.text-xxs { font-size: 0.65rem; }
+
+.opacity-7 { opacity: 0.7; }
+.opacity-8 { opacity: 0.8; }
+.opacity-10 { opacity: 1; }
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 0;
+    padding: 1rem 1.5rem 0.5rem;
+}
+
+.card-body {
+    padding: 1rem 1.5rem;
+}
+
+/* ============================================
+   LIST GROUP
+   ============================================ */
+.list-group-flush .list-group-item {
+    border-left: 0;
+    border-right: 0;
+}
+
+.list-group-flush .list-group-item:first-child {
+    border-top: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    #tableMonitoring {
+        table-layout: auto;
+    }
+    
+    #tableMonitoring th,
+    #tableMonitoring td {
+        width: auto !important;
+        padding: 8px 6px;
+    }
+    
+    .table .avatar-wrapper {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+    }
+    
+    .table .avatar-wrapper img,
+    .table .avatar-wrapper .avatar-initials {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+        font-size: 12px;
+    }
+    
+    .avatar-status-indicator {
+        width: 12px;
+        height: 12px;
+        font-size: 6px;
+    }
+    
+    .nav-pills-custom .nav-link {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header {
+        padding: 0.75rem 1rem 0.5rem;
+    }
+    
+    .card-body {
+        padding: 0.75rem 1rem;
+    }
+    
+    .icon-shape {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* ============================================
+   HORIZONTAL SEPARATOR
+   ============================================ */
+hr.horizontal {
+    border-top: 1px solid;
+}
+
+hr.horizontal.light {
+    border-color: rgba(255,255,255,0.4);
+}
+
+/* ============================================
+   BORDER OPACITY
+   ============================================ */
+.border-opacity-25 {
+    border-color: rgba(255,255,255,0.25) !important;
+}
+
+/* ============================================
+   CHART CONTAINERS
+   ============================================ */
+#chartOmsetHarian,
+#chartOmsetLapak {
+    max-width: 100%;
+}

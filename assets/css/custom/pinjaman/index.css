@@ -1,0 +1,333 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/pinjaman/index.css
+ * Stylesheet untuk halaman Daftar Pinjaman
+ * VERSION: 2.0
+ * ============================================
+ */
+
+/* ============================================
+   SMALL BOX (STATISTIK CARDS)
+   ============================================ */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.small-box > .inner {
+    padding: 10px;
+}
+
+.small-box > .inner h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    white-space: nowrap;
+    padding: 0;
+}
+
+.small-box > .inner p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.small-box > .icon {
+    color: rgba(0,0,0,.15);
+    z-index: 0;
+}
+
+.small-box > .icon > i {
+    font-size: 70px;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    transition: transform .3s linear;
+}
+
+.small-box:hover > .icon > i {
+    transform: scale(1.1);
+}
+
+.small-box.bg-info { background-color: #17a2b8 !important; color: #fff; }
+.small-box.bg-success { background-color: #28a745 !important; color: #fff; }
+.small-box.bg-warning { background-color: #ffc107 !important; color: #212529; }
+.small-box.bg-danger { background-color: #dc3545 !important; color: #fff; }
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    border: 0;
+    margin-bottom: 1rem;
+}
+
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-outline.card-primary {
+    border-top-color: #007bff;
+}
+
+.card-header {
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: transparent;
+}
+
+.card-header .card-title {
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.card-tools {
+    float: right;
+}
+
+.card-tools .btn {
+    margin-left: 5px;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.table thead.bg-primary {
+    background-color: #007bff !important;
+}
+
+.table thead.bg-primary th {
+    color: #fff;
+    border-color: rgba(255,255,255,0.2);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.075);
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+    padding: 0.35em 0.65em;
+}
+
+.badge-primary { background-color: #007bff; color: #fff; }
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #212529; }
+.badge-danger { background-color: #dc3545; color: #fff; }
+.badge-secondary { background-color: #6c757d; color: #fff; }
+
+/* Status badges */
+.badge i {
+    margin-right: 3px;
+}
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn {
+    border-radius: 0.25rem;
+    font-weight: 500;
+}
+
+.btn-primary { background-color: #007bff; border-color: #007bff; }
+.btn-secondary { background-color: #6c757d; border-color: #6c757d; }
+.btn-success { background-color: #28a745; border-color: #28a745; }
+.btn-info { background-color: #17a2b8; border-color: #17a2b8; }
+.btn-warning { background-color: #ffc107; border-color: #ffc107; color: #212529; }
+.btn-danger { background-color: #dc3545; border-color: #dc3545; }
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-xs {
+    padding: 0.15rem 0.4rem;
+    font-size: 0.75rem;
+}
+
+.btn-group .btn {
+    margin-right: 2px;
+}
+
+.btn-group .btn:last-child {
+    margin-right: 0;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+.form-control-sm {
+    height: calc(1.5em + 0.5rem + 2px);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   SELECT2 STYLING
+   ============================================ */
+.select2-container--bootstrap4 .select2-selection {
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    min-height: calc(1.5em + 0.5rem + 2px);
+}
+
+.select2-container--bootstrap4 .select2-selection--single {
+    padding: 0.25rem 0.5rem;
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: 1.5;
+}
+
+/* ============================================
+   TEXT STYLING
+   ============================================ */
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-primary { color: #007bff !important; }
+.text-warning { color: #ffc107 !important; }
+.text-muted { color: #6c757d !important; }
+
+.font-weight-bold { font-weight: 700 !important; }
+
+/* ============================================
+   LINK STYLING
+   ============================================ */
+a.font-weight-bold {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a.font-weight-bold:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.fa-inbox.fa-3x {
+    font-size: 3rem;
+    opacity: 0.5;
+}
+
+td .fa-inbox {
+    color: #6c757d;
+}
+
+/* ============================================
+   CICILAN INFO
+   ============================================ */
+td .badge-info {
+    font-size: 0.85em;
+}
+
+td small.text-muted {
+    display: block;
+    margin-top: 3px;
+}
+
+/* ============================================
+   KARYAWAN INFO
+   ============================================ */
+td .fa-store {
+    font-size: 0.8em;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    .small-box > .inner h3 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .small-box > .inner h3 {
+        font-size: 1.5rem;
+    }
+    
+    .small-box > .icon > i {
+        font-size: 50px;
+    }
+    
+    .card-tools {
+        float: none;
+        display: block;
+        margin-top: 10px;
+    }
+    
+    .card-tools .btn {
+        margin-left: 0;
+        margin-right: 5px;
+        margin-bottom: 5px;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-group {
+        margin-bottom: 0.75rem;
+    }
+    
+    .card-header h3 {
+        font-size: 1rem;
+    }
+    
+    .btn-xs {
+        padding: 0.1rem 0.3rem;
+        font-size: 0.7rem;
+    }
+}

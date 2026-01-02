@@ -1,0 +1,431 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/lapak/add.css
+ * Stylesheet untuk halaman Tambah Lapak
+ * VERSION: 2.1
+ * ============================================
+ */
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card-outline {
+    border-top-width: 3px;
+}
+
+.card-primary.card-outline {
+    border-top-color: #007bff;
+}
+
+.card-success.card-outline {
+    border-top-color: #28a745;
+}
+
+.card-info.card-outline {
+    border-top-color: #17a2b8;
+}
+
+.card-warning.card-outline {
+    border-top-color: #ffc107;
+}
+
+.card-secondary.card-outline {
+    border-top-color: #6c757d;
+}
+
+/* ============================================
+   FORM STYLING
+   ============================================ */
+.form-group label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.15);
+}
+
+/* ============================================
+   CUSTOM FILE INPUT
+   ============================================ */
+.custom-file-label::after {
+    content: "Browse";
+}
+
+/* ============================================
+   IMAGE THUMBNAIL
+   ============================================ */
+.img-thumbnail {
+    border-radius: 8px;
+    background-color: #f8f9fa;
+}
+
+#imagePreviewArea {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#previewImg {
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ============================================
+   CUSTOM CONTROL
+   ============================================ */
+.custom-control-label {
+    cursor: pointer;
+}
+
+/* ============================================
+   SELECT2 STYLING
+   ============================================ */
+.select2-container--bootstrap4 .select2-selection {
+    height: calc(2.25rem + 2px) !important;
+}
+
+/* ============================================
+   CURRENCY INPUT STYLING
+   ============================================ */
+.currency-input {
+    text-align: right;
+}
+
+/* ============================================
+   BBM PREVIEW CARD
+   ============================================ */
+.card.bg-light {
+    border: 1px dashed #dee2e6;
+}
+
+.card.bg-light .card-body {
+    padding: 1rem;
+}
+
+/* ============================================
+   PEMBULATAN PREVIEW
+   ============================================ */
+.border-success {
+    border-width: 2px !important;
+}
+
+.border-success .card-header {
+    padding: 0.5rem 1rem;
+}
+
+/* ============================================
+   SUMMARY CARD (SIDEBAR)
+   ============================================ */
+.card-primary .table td {
+    border-color: rgba(255,255,255,0.1);
+    padding: 0.5rem 0.75rem;
+}
+
+.card-primary .table tr.bg-success td {
+    padding: 0.75rem;
+}
+
+.card-primary .card-body.p-0 {
+    padding: 0 !important;
+}
+
+.card-primary .table {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   HIGHLIGHT TABLE
+   ============================================ */
+.table thead th.bg-warning {
+    background-color: #fff3cd !important;
+}
+
+.table .bg-light.text-success {
+    background-color: #d4edda !important;
+}
+
+/* ============================================
+   ALERT STYLING
+   ============================================ */
+.alert {
+    border-radius: 0.5rem;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+/* ============================================
+   INPUT GROUP
+   ============================================ */
+.input-group-text {
+    background-color: #e9ecef;
+    border-color: #ced4da;
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+.badge {
+    font-weight: 500;
+}
+
+.badge-success { background-color: #28a745; }
+.badge-danger { background-color: #dc3545; }
+.badge-warning { background-color: #ffc107; color: #212529; }
+.badge-info { background-color: #17a2b8; }
+.badge-secondary { background-color: #6c757d; }
+.badge-primary { background-color: #007bff; }
+
+/* ============================================
+   BUTTON STYLING
+   ============================================ */
+.btn-lg {
+    padding: 0.75rem 1.25rem;
+    font-size: 1.1rem;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-outline-secondary {
+    border-color: #6c757d;
+    color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-outline-info {
+    border-color: #17a2b8;
+    color: #17a2b8;
+}
+
+.btn-outline-info:hover {
+    background-color: #17a2b8;
+    color: #fff;
+}
+
+.btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* ============================================
+   COLLAPSE TABLE
+   ============================================ */
+#contohPembulatan .table {
+    font-size: 0.875rem;
+}
+
+#contohPembulatan .table th,
+#contohPembulatan .table td {
+    padding: 0.5rem;
+    vertical-align: middle;
+}
+
+/* ============================================
+   MAP PREVIEW
+   ============================================ */
+#mapPreview .alert {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   GRID GAP
+   ============================================ */
+.d-grid.gap-2 > * {
+    margin-bottom: 0.5rem;
+}
+
+.d-grid.gap-2 > *:last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   FONT WEIGHT UTILITIES
+   ============================================ */
+.font-weight-bold {
+    font-weight: 700 !important;
+}
+
+.font-weight-normal {
+    font-weight: 400 !important;
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+.text-danger { color: #dc3545 !important; }
+.text-success { color: #28a745 !important; }
+.text-info { color: #17a2b8 !important; }
+.text-warning { color: #ffc107 !important; }
+.text-primary { color: #007bff !important; }
+.text-muted { color: #6c757d !important; }
+
+/* ============================================
+   BACKGROUND COLORS
+   ============================================ */
+.bg-success { background-color: #28a745 !important; }
+.bg-light { background-color: #f8f9fa !important; }
+
+/* ============================================
+   CARD TOOLS BADGE
+   ============================================ */
+.card-tools .badge {
+    font-size: 0.75rem;
+    padding: 0.35em 0.65em;
+}
+
+/* ============================================
+   HORIZONTAL RULE
+   ============================================ */
+hr {
+    margin: 1rem 0;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+/* ============================================
+   OPACITY FOR DISABLED FIELDS
+   ============================================ */
+.form-group[style*="opacity: 0.5"] input {
+    background-color: #e9ecef;
+}
+
+/* ============================================
+   PREVIEW SECTIONS
+   ============================================ */
+#preview_total_km,
+#preview_bbm_keluar,
+#preview_bbm_harian,
+#preview_bbm_bulanan,
+#preview_bensin_asli,
+#preview_bensin_slip {
+    transition: color 0.3s ease;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .col-md-8,
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .row.text-center .col-md-3,
+    .row.text-center .col-md-4 {
+        margin-bottom: 1rem;
+    }
+    
+    .row.text-center .col-md-3:last-child,
+    .row.text-center .col-md-4:last-child {
+        margin-bottom: 0;
+    }
+    
+    #contohPembulatan .table {
+        font-size: 0.75rem;
+    }
+    
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header .card-title {
+        font-size: 0.9rem;
+    }
+    
+    .card-tools .badge {
+        font-size: 0.65rem;
+    }
+    
+    .input-group-text {
+        padding: 0.375rem 0.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .form-group label {
+        font-size: 0.875rem;
+    }
+}
+
+/* ============================================
+   ANIMATION
+   ============================================ */
+.fa-spin {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ============================================
+   ARROW ICON FOR PREVIEW
+   ============================================ */
+.fa-arrow-right.fa-2x {
+    opacity: 0.5;
+}
+
+/* ============================================
+   SMALL TEXT
+   ============================================ */
+small.text-muted {
+    font-size: 0.8rem;
+}
+
+small.d-block {
+    display: block !important;
+}
+
+/* ============================================
+   TABLE IN COLLAPSE
+   ============================================ */
+.collapse .table-responsive {
+    margin-top: 0.5rem;
+}
+
+/* ============================================
+   CARD FOOTER
+   ============================================ */
+.card-footer.text-center {
+    background-color: rgba(0,0,0,0.03);
+    border-top: 1px solid rgba(0,0,0,0.125);
+}
+
+.card-footer.py-2 {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}

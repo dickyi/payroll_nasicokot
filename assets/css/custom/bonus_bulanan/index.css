@@ -1,0 +1,566 @@
+/**
+ * ============================================
+ * FILE: assets/css/custom/bonus_bulanan/index.css
+ * Stylesheet untuk halaman Index Bonus Bulanan
+ * VERSION: 2.1
+ * ============================================
+ */
+
+/* ============================================
+   CONTENT HEADER
+   ============================================ */
+.content-header {
+    padding: 15px 0;
+}
+
+.content-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #343a40;
+}
+
+/* ============================================
+   STATS CARDS (SMALL BOX)
+   ============================================ */
+.small-box {
+    border-radius: 4px;
+    position: relative;
+    display: block;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.small-box > .inner {
+    padding: 15px;
+}
+
+.small-box h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    white-space: nowrap;
+}
+
+.small-box p {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+.small-box .icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 50px;
+    opacity: 0.15;
+}
+
+/* Background Colors */
+.bg-info { background-color: #17a2b8 !important; color: #fff !important; }
+.bg-success { background-color: #28a745 !important; color: #fff !important; }
+.bg-warning { background-color: #ffc107 !important; color: #343a40 !important; }
+.bg-primary { background-color: #007bff !important; color: #fff !important; }
+.bg-teal { background-color: #20c997 !important; color: #fff !important; }
+.bg-purple { background-color: #6f42c1 !important; color: #fff !important; }
+.bg-orange { background-color: #fd7e14 !important; color: #fff !important; }
+.bg-cyan { background-color: #17a2b8 !important; color: #fff !important; }
+
+/* ============================================
+   CARD STYLING
+   ============================================ */
+.card {
+    margin-bottom: 1rem;
+    border: 1px solid rgba(0,0,0,.125);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(0,0,0,.125);
+    background-color: #fff;
+}
+
+.card-header .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-footer {
+    padding: 12px 15px;
+    background-color: #f8f9fa;
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+.table-container {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f4f6f9;
+    border-bottom: 2px solid #dee2e6;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #6c757d;
+    padding: 10px 12px;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.table tbody td {
+    padding: 10px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 0.875rem;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(0,0,0,.02);
+}
+
+/* ============================================
+   EMPLOYEE INFO CELL
+   ============================================ */
+.employee-info {
+    display: flex;
+    align-items: center;
+}
+
+.employee-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.8rem;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.employee-avatar.primary {
+    background-color: #007bff;
+    border: 2px solid #0056b3;
+}
+
+.employee-avatar.magang {
+    background-color: #17a2b8;
+    border: 2px solid #138496;
+}
+
+.employee-avatar.kontrak {
+    background-color: #6f42c1;
+    border: 2px solid #5a32a3;
+}
+
+.employee-details .name {
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 2px;
+}
+
+.employee-details .meta {
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+
+/* ============================================
+   LAPAK BADGE
+   ============================================ */
+.lapak-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.lapak-badge.pasar { background-color: #fff3e0; color: #e65100; }
+.lapak-badge.mall { background-color: #f3e5f5; color: #7b1fa2; }
+.lapak-badge.kantor,
+.lapak-badge.perkantoran { background-color: #e8f5e9; color: #2e7d32; }
+.lapak-badge.event { background-color: #fce4ec; color: #c2185b; }
+.lapak-badge.kampus { background-color: #e3f2fd; color: #1565c0; }
+.lapak-badge.pinggir_jalan { background-color: #fff8e1; color: #f57f17; }
+.lapak-badge.perumahan { background-color: #e8eaf6; color: #3f51b5; }
+
+/* ============================================
+   PRIMARY BADGE
+   ============================================ */
+.primary-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    background-color: #007bff;
+    color: #fff;
+}
+
+.primary-badge.yes { background-color: #007bff; }
+.primary-badge.no { background-color: #6c757d; }
+
+/* ============================================
+   STATUS KARYAWAN BADGE
+   ============================================ */
+.status-karyawan-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.status-karyawan-badge.tetap { background-color: #28a745; color: #fff; }
+.status-karyawan-badge.kontrak { background-color: #6f42c1; color: #fff; }
+.status-karyawan-badge.magang { background-color: #17a2b8; color: #fff; }
+
+/* ============================================
+   PENUGASAN BADGE
+   ============================================ */
+.penugasan-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.penugasan-badge.tetap { background-color: #28a745; color: #fff; }
+.penugasan-badge.magang { background-color: #17a2b8; color: #fff; }
+.penugasan-badge.rotasi { background-color: #ffc107; color: #343a40; }
+.penugasan-badge.backup { background-color: #6c757d; color: #fff; }
+.penugasan-badge.tidak_ada_penugasan { background-color: #e9ecef; color: #495057; }
+
+/* ============================================
+   STANDARD BADGES
+   ============================================ */
+.badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+.badge-secondary { background-color: #6c757d; color: #fff; }
+.badge-warning { background-color: #ffc107; color: #343a40; }
+.badge-success { background-color: #28a745; color: #fff; }
+.badge-info { background-color: #17a2b8; color: #fff; }
+.badge-primary { background-color: #007bff; color: #fff; }
+.badge-danger { background-color: #dc3545; color: #fff; }
+.badge-light { background-color: #e9ecef; color: #495057; }
+.badge-purple { background-color: #6f42c1; color: #fff; }
+.badge-cyan { background-color: #17a2b8; color: #fff; }
+
+/* ============================================
+   MONEY DISPLAY
+   ============================================ */
+.money {
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 0.85rem;
+}
+
+.money-positive { color: #28a745; }
+.money-negative { color: #dc3545; }
+.money-total { color: #007bff; font-weight: 700; }
+
+/* ============================================
+   ACTION BUTTONS
+   ============================================ */
+.btn-group-action .btn {
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    border-radius: 3px;
+    margin: 0 1px;
+}
+
+/* ============================================
+   BULK ACTION BAR
+   ============================================ */
+.bulk-action-bar {
+    background-color: #28a745;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    display: none;
+    color: #fff;
+}
+
+.bulk-action-bar.active {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.bulk-action-bar .info {
+    font-size: 0.9rem;
+}
+
+.bulk-action-bar .actions .btn {
+    margin-left: 5px;
+}
+
+.bulk-action-bar .btn:disabled {
+    opacity: 0.5;
+}
+
+/* ============================================
+   FILTER FORM
+   ============================================ */
+.filter-card .form-control,
+.filter-card .form-select {
+    font-size: 0.875rem;
+}
+
+/* ============================================
+   PERIOD BADGE
+   ============================================ */
+.period-badge {
+    background-color: #28a745;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6c757d;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #dee2e6;
+}
+
+/* ============================================
+   MODAL STYLING
+   ============================================ */
+.modal-header {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-header.bg-success { background-color: #28a745 !important; }
+.modal-header.bg-danger { background-color: #dc3545 !important; }
+.modal-header.bg-warning { background-color: #ffc107 !important; }
+
+.modal-header.bg-success,
+.modal-header.bg-danger { color: #fff; }
+.modal-header.bg-warning { color: #343a40; }
+
+.modal-header.bg-success .close,
+.modal-header.bg-danger .close { color: #fff; opacity: 0.8; }
+
+.modal-header.bg-success .close:hover,
+.modal-header.bg-danger .close:hover { opacity: 1; }
+
+.modal-title {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.modal-body {
+    padding: 15px;
+}
+
+.modal-footer {
+    padding: 10px 15px;
+    border-top: 1px solid #dee2e6;
+}
+
+/* ============================================
+   INFO BOX IN MODAL
+   ============================================ */
+.info-box-modal {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+.info-box-modal .row-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.info-box-modal .row-item:last-child {
+    border-bottom: none;
+}
+
+/* ============================================
+   TARGET BADGE
+   ============================================ */
+.target-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.target-badge.tercapai {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.target-badge.tidak-tercapai {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* ============================================
+   LAPAK STATS CARD
+   ============================================ */
+.lapak-stats-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    padding: 15px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.lapak-stats-card h6 {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    margin-bottom: 5px;
+}
+
+.lapak-stats-card .value {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.lapak-stats-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.lapak-stats-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.lapak-stats-item:last-child {
+    border-bottom: none;
+}
+
+/* ============================================
+   PENUGASAN STATS CARD
+   ============================================ */
+.penugasan-stats-card {
+    border-left: 4px solid #6f42c1;
+}
+
+.penugasan-stats-card .stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.penugasan-stats-card .stat-item:last-child {
+    border-bottom: none;
+}
+
+/* ============================================
+   STATUS STATS CARD
+   ============================================ */
+.status-stats-card {
+    border-left: 4px solid #17a2b8;
+}
+
+/* ============================================
+   FUEL BADGE
+   ============================================ */
+.fuel-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.fuel-badge.lapak { background-color: #d4edda; color: #155724; }
+.fuel-badge.karyawan { background-color: #cce5ff; color: #004085; }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .small-box h3 {
+        font-size: 1.2rem;
+    }
+    
+    .small-box .icon {
+        font-size: 40px;
+    }
+    
+    .bulk-action-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .bulk-action-bar .actions {
+        margin-top: 10px;
+    }
+    
+    .table thead th,
+    .table tbody td {
+        padding: 8px 6px;
+        font-size: 0.75rem;
+    }
+    
+    .employee-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header .card-title {
+        font-size: 0.9rem;
+    }
+    
+    .filter-card .form-control {
+        font-size: 0.8rem;
+    }
+}

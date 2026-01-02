@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Perjalanan Belajar Web Development",
+    "slug": "perjalanan-belajar-web-development",
+    "excerpt": "Pengalaman dan tips dalam mempelajari web development dari nol hingga mahir.",
+    "content": "<h2>Memulai Perjalanan</h2><p>Perjalanan belajar web development dimulai dengan rasa penasaran yang besar. Saya memulai dengan mempelajari HTML sebagai fondasi dasar pembuatan website.</p><h3>Langkah-langkah Belajar</h3><ol><li><strong>HTML & CSS</strong> - Mempelajari struktur dan styling web</li><li><strong>JavaScript</strong> - Menambahkan interaktivitas</li><li><strong>PHP</strong> - Backend development</li><li><strong>CodeIgniter</strong> - Framework MVC</li><li><strong>Database</strong> - MySQL untuk data management</li></ol><h3>Tips untuk Pemula</h3><p>Berikut beberapa tips yang saya pelajari selama perjalanan belajar:</p><ul><li>Konsisten belajar setiap hari, minimal 1-2 jam</li><li>Praktik langsung dengan membuat project</li><li>Jangan takut untuk mencoba dan membuat error</li><li>Bergabung dengan komunitas developer</li><li>Selalu update dengan teknologi terbaru</li></ul><h3>Kesimpulan</h3><p>Belajar web development adalah perjalanan yang panjang namun sangat rewarding. Yang terpenting adalah konsistensi dan terus berlatih.</p>",
+    "image": "webDesign.avif",
+    "category": "Programming",
+    "author": "Admin",
+    "date": "2024-01-15",
+    "views": 125,
+    "pdf": null
+  },
+  {
+    "id": 2,
+    "title": "Mengenal CodeIgniter Framework",
+    "slug": "mengenal-codeigniter-framework",
+    "excerpt": "Pengenalan lengkap tentang CodeIgniter, framework PHP yang powerful dan mudah dipelajari.",
+    "content": "<h2>Apa itu CodeIgniter?</h2><p>CodeIgniter adalah framework PHP yang menggunakan arsitektur Model-View-Controller (MVC). Framework ini terkenal karena ringan, cepat, dan mudah dipelajari oleh pemula.</p><h3>Keunggulan CodeIgniter</h3><ul><li><strong>Ringan dan Cepat</strong> - Ukuran file kecil dan performa tinggi</li><li><strong>Dokumentasi Lengkap</strong> - User guide yang detail dan mudah dipahami</li><li><strong>MVC Pattern</strong> - Struktur kode yang terorganisir</li><li><strong>Security Features</strong> - Built-in protection untuk XSS, CSRF, dll</li><li><strong>Komunitas Besar</strong> - Banyak tutorial dan support</li></ul><h3>Struktur Folder CodeIgniter</h3><pre>application/\n├── controllers/  (Logic aplikasi)\n├── models/       (Database interaction)\n├── views/        (Tampilan UI)\n└── config/       (Konfigurasi)</pre><h3>Cara Memulai</h3><ol><li>Download CodeIgniter dari website resmi</li><li>Extract dan letakkan di folder htdocs (XAMPP)</li><li>Konfigurasi base_url di config.php</li><li>Mulai coding!</li></ol><p>CodeIgniter adalah pilihan yang tepat untuk belajar framework PHP pertama kali.</p>",
+    "image": "mvc.jpg",
+    "category": "Tutorial",
+    "author": "Admin",
+    "date": "2024-02-20",
+    "views": 98,
+    "pdf": null
+  },
+  {
+    "id": 3,
+    "title": "Tips Membuat Portfolio Website",
+    "slug": "tips-membuat-portfolio-website",
+    "excerpt": "Panduan praktis membuat website portfolio yang menarik dan profesional untuk meningkatkan karir.",
+    "content": "<h2>Kenapa Butuh Portfolio Website?</h2><p>Portfolio website adalah representasi digital dari kemampuan dan karya Anda. Ini adalah cara terbaik untuk menunjukkan skill kepada calon employer atau klien.</p><h3>Elemen Penting Portfolio</h3><ol><li><strong>About Me</strong> - Perkenalan diri dan background</li><li><strong>Skills</strong> - Kemampuan teknis yang dikuasai</li><li><strong>Projects</strong> - Showcase project terbaik</li><li><strong>Contact</strong> - Cara menghubungi Anda</li><li><strong>Resume/CV</strong> - Link download CV</li></ol><h3>Tips Desain</h3><ul><li>Gunakan desain yang clean dan modern</li><li>Pastikan website responsive (mobile-friendly)</li><li>Loading time harus cepat</li><li>Navigasi yang mudah</li><li>Gunakan color scheme yang konsisten</li></ul><h3>Konten yang Menarik</h3><p>Beberapa hal yang perlu diperhatikan dalam konten:</p><ul><li>Tampilkan hanya project terbaik (quality over quantity)</li><li>Sertakan screenshot atau demo live</li><li>Jelaskan teknologi yang digunakan</li><li>Ceritakan problem solving yang dilakukan</li><li>Update secara berkala</li></ul><h3>Call to Action</h3><p>Jangan lupa untuk memasang tombol atau link yang jelas untuk:</p><ul><li>Download CV/Resume</li><li>Contact form atau email</li><li>Link ke LinkedIn, GitHub, dll</li></ul><p>Dengan portfolio website yang baik, peluang mendapat pekerjaan atau project akan meningkat signifikan!</p>",
+    "image": "webPortofoilo.png",
+    "category": "Career",
+    "author": "Admin",
+    "date": "2024-03-10",
+    "views": 156,
+    "pdf": null
+  },
+  {
+    "id": 4,
+    "title": "Analisis Perancangan Sistem Reservasi Online Rumah Sakit RSIAN Nganjuk",
+    "slug": "analisis-sistem-reservasi-online-rsian-nganjuk",
+    "excerpt": "Penelitian tentang pengembangan sistem reservasi online untuk meningkatkan efisiensi operasional dan kualitas layanan di Rumah Sakit Islam Aisyiyah Nganjuk.",
+    "content": "<h2>Abstrak</h2><p>Pengembangan teknologi informasi telah mendorong transformasi di sektor kesehatan, termasuk Rumah Sakit Islam Aisyiyah Nganjuk (RSIAN Nganjuk), yang menghadapi tantangan terkait antrian panjang dan waktu tunggu pasien akibat sistem pendaftaran konvensional yang kurang optimal dan berdampak negatif pada efisiensi operasional serta kepuasan pasien.</p><p>Penelitian ini bertujuan menganalisis efektivitas sistem pendaftaran saat ini, mengidentifikasi faktor penyebab antrian panjang, serta merancang dan mengevaluasi sistem reservasi online untuk meningkatkan kualitas layanan rumah sakit. Sistem reservasi online yang diusulkan memungkinkan pasien mendaftar dari mana saja tanpa harus hadir langsung di rumah sakit, sehingga mengurangi kepadatan dan mempercepat proses layanan, serta menyediakan informasi jadwal dokter secara real-time yang terintegrasi dengan sistem informasi rumah sakit yang ada, memberikan akses layanan kesehatan yang lebih cepat dan akurat.</p><div class='alert alert-info mt-3 mb-3'><strong><i class='fas fa-key'></i> Kata Kunci:</strong> Sistem Reservasi, Rumah Sakit, Teknologi Informasi, PIECES</div><h2>Pendahuluan</h2><p>Keberadaan teknologi informasi telah mendorong transformasi layanan kesehatan untuk meningkatkan efisiensi dan kualitas pelayanan. Rumah Sakit Islam Aisyiyah Nganjuk (RSIAN Nganjuk) menghadapi tantangan berupa antrian panjang dan waktu tunggu yang berdampak negatif terhadap efisiensi operasional dan kenyamanan pasien.</p><p>Sistem pendaftaran konvensional terbukti kurang optimal, mengakibatkan penurunan kualitas layanan. Untuk mengatasi hal ini, pengembangan sistem reservasi online diharapkan menjadi solusi efektif, memungkinkan pasien mendaftar dari mana saja tanpa perlu hadir langsung. Sistem ini tidak hanya mengurangi kepadatan rumah sakit, tetapi juga mempercepat proses layanan dan meningkatkan efisiensi operasional.</p><h2>Bahan dan Metode</h2><p>Penelitian ini menggunakan <strong>metode PIECES</strong> untuk mengevaluasi sistem pendaftaran rumah sakit berdasarkan enam aspek utama:</p><ul><li><strong>Performance</strong> - Kinerja sistem</li><li><strong>Information</strong> - Kualitas informasi</li><li><strong>Economics</strong> - Aspek ekonomi</li><li><strong>Control</strong> - Kontrol dan keamanan</li><li><strong>Efficiency</strong> - Efisiensi operasional</li><li><strong>Services</strong> - Kualitas layanan</li></ul><p>Hasil analisis menunjukkan bahwa sistem reservasi online dapat meningkatkan kinerja dengan mempercepat proses pendaftaran, menyediakan informasi yang lebih akurat, menurunkan biaya operasional, serta meningkatkan kontrol terhadap data pasien melalui fitur autentikasi.</p><h2>Perancangan Sistem</h2><p>Perancangan sistem yang diusulkan mencakup komponen sistem yang akan diintegrasikan untuk membentuk sistem reservasi online yang efisien. Ini termasuk pengembangan:</p><ol><li><strong>Flow Map</strong> - Alur proses sistem</li><li><strong>Data Flow Diagram (DFD)</strong> - Diagram aliran data</li><li><strong>Entity Relationship Diagram (ERD)</strong> - Relasi database</li></ol><p>Komponen-komponen ini digunakan untuk merancang aliran data dan interaksi sistem secara menyeluruh.</p><h2>Kesimpulan</h2><p>Implementasi sistem reservasi online di Rumah Sakit Islam Aisyiyah Nganjuk diharapkan dapat:</p><ul><li>Meningkatkan efisiensi operasional rumah sakit</li><li>Mengurangi waktu tunggu pasien secara signifikan</li><li>Meningkatkan kualitas pelayanan kesehatan</li><li>Memberikan akses layanan yang lebih cepat dan akurat</li><li>Meningkatkan kepuasan pasien</li></ul><p>Diharapkan, sistem ini juga dapat menjadi model bagi rumah sakit lain dalam mengelola layanan kesehatan yang lebih baik dan modern di era digital.</p><h2>Daftar Pustaka</h2><ol><li>Akbar, M. I., & Trie Novka, H. (2023). Rancang Bangun Sistem Informasi Antrian dan Pendaftaran Rawat Jalan Rumah Sakit Medika Lestari. <em>Jurnal Universal Technic</em>, 2(1), 112–136.</li><li>Alimuddin, S., & Ahsan, M. (2023). Analisis Sistem Antrian dan Optimalisasi Layanan pada UPTD Puskesmas Lakessi Parepare. <em>Journal of Mathematics Learning Innovation (Jmli)</em>, 1(2), 163–175.</li><li>Daraba, D., Salam, R., Wijaya, I. D., Baharuddin, A., Sunarsi, D., & Bustamin, B. (2023). Membangun Pelayanan Publik Yang Inovatif Dan Efisien Di Era Digital Di Indonesia. <em>Jurnal Pallangga Praja (JPP)</em>, 5(1), 31–40.</li></ol>",
+    "image": "blog333.png",
+    "category": "Research",
+    "author": "Tim Peneliti",
+    "date": "2024-11-10",
+    "views": 245,
+    "pdf": "Analisis_Perancangan_Sistem_Reservasi_Online_Rumah_Sakit_RSIAN_Nganjuk.pdf"
+  }
+]

@@ -1,0 +1,384 @@
+/**
+ * Karyawan Index Page Styles
+ * Path: assets/css/custom/karyawan/index.css
+ * Version: 2.3 - Uang Bensin dari Lapak
+ */
+
+/* =============================================
+   SMALL BOX COMPONENTS
+   ============================================= */
+.small-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0, 0, 0, .125), 0 1px 3px rgba(0, 0, 0, .2);
+    display: block;
+    margin-bottom: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.small-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .2);
+}
+
+.small-box > .inner {
+    padding: 15px;
+}
+
+.small-box > .small-box-footer {
+    background-color: rgba(0, 0, 0, .1);
+    color: rgba(255, 255, 255, .8);
+    display: block;
+    padding: 5px 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+    font-size: 0.875rem;
+}
+
+.small-box > .small-box-footer:hover {
+    background-color: rgba(0, 0, 0, .15);
+    color: #fff;
+}
+
+.small-box .icon {
+    color: rgba(0, 0, 0, .15);
+    z-index: 0;
+}
+
+.small-box .icon > i {
+    font-size: 70px;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    transition: transform .3s linear;
+}
+
+.small-box:hover .icon > i {
+    transform: scale(1.1);
+}
+
+.small-box h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.small-box p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* =============================================
+   INFO BOX COMPONENTS
+   ============================================= */
+.info-box {
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0, 0, 0, .125), 0 1px 3px rgba(0, 0, 0, .2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.info-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+}
+
+.info-box .progress {
+    background-color: rgba(255, 255, 255, .3);
+    height: 4px;
+    margin: 8px 0;
+}
+
+.info-box .progress-bar {
+    background-color: rgba(255, 255, 255, .9);
+}
+
+.info-box .progress-description {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+/* =============================================
+   TABLE STYLING
+   ============================================= */
+.table td {
+    vertical-align: middle;
+}
+
+.table thead th {
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.table tbody td {
+    font-size: 0.85rem;
+}
+
+/* =============================================
+   BADGE STYLING
+   ============================================= */
+.badge {
+    font-size: 0.72rem;
+    padding: 0.35em 0.55em;
+    font-weight: 500;
+}
+
+.badge-light {
+    background-color: #f4f6f9;
+    border: 1px solid #dee2e6;
+}
+
+.badge-primary {
+    background-color: #007bff;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+}
+
+.badge-success {
+    background-color: #28a745;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+}
+
+.badge-danger {
+    background-color: #dc3545;
+}
+
+/* =============================================
+   BUTTON GROUP STYLING
+   ============================================= */
+.btn-group .btn {
+    margin: 0 1px;
+    padding: 0.25rem 0.4rem;
+}
+
+/* =============================================
+   CARD TOOLS
+   ============================================= */
+.card-tools .btn {
+    margin-left: 5px;
+}
+
+/* =============================================
+   IMAGE STYLING
+   ============================================= */
+.img-circle {
+    transition: transform 0.2s ease;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+}
+
+.img-circle:hover {
+    transform: scale(1.15);
+}
+
+/* =============================================
+   WHATSAPP LINK STYLING
+   ============================================= */
+a.text-success:hover {
+    text-decoration: none;
+    color: #128C7E !important;
+}
+
+/* =============================================
+   EMPTY STATE STYLING
+   ============================================= */
+.text-muted i.fa-3x {
+    opacity: 0.5;
+}
+
+/* =============================================
+   UANG BENSIN STYLING (v2.3)
+   ============================================= */
+.fa-gas-pump {
+    color: #28a745;
+}
+
+/* =============================================
+   TOOLTIP STYLING
+   ============================================= */
+.tooltip-inner {
+    max-width: 250px;
+    text-align: left;
+}
+
+/* =============================================
+   DATATABLE ADJUSTMENTS
+   ============================================= */
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    padding: 0.375rem 0.75rem;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    padding: 0.375rem 0.75rem;
+}
+
+.dataTables_wrapper .dataTables_info {
+    padding-top: 0.5rem;
+}
+
+.dataTables_wrapper .dataTables_paginate {
+    padding-top: 0.5rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.25rem 0.5rem;
+    margin: 0 2px;
+    border-radius: 0.25rem;
+}
+
+/* =============================================
+   SELECT2 ADJUSTMENTS
+   ============================================= */
+.select2-container--bootstrap4 .select2-selection {
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    height: calc(2.25rem + 2px);
+}
+
+.select2-container--bootstrap4 .select2-selection--single .select2-selection__rendered {
+    line-height: calc(2.25rem - 2px);
+}
+
+/* =============================================
+   FILTER CARD STYLING
+   ============================================= */
+#filterForm .form-group {
+    margin-bottom: 0.5rem;
+}
+
+#filterForm label {
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+}
+
+/* =============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================= */
+@media (max-width: 992px) {
+    .small-box h3 {
+        font-size: 1.8rem;
+    }
+    
+    .small-box .icon > i {
+        font-size: 50px;
+    }
+    
+    .info-box-number {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .btn-group .btn {
+        padding: 0.2rem 0.35rem;
+        font-size: 0.75rem;
+    }
+    
+    .table thead th {
+        font-size: 0.7rem;
+    }
+    
+    .table tbody td {
+        font-size: 0.75rem;
+    }
+    
+    .badge {
+        font-size: 0.65rem;
+    }
+    
+    .card-tools .btn-sm {
+        padding: 0.2rem 0.4rem;
+        font-size: 0.75rem;
+    }
+    
+    #filterForm .d-flex {
+        flex-direction: column;
+    }
+    
+    #filterForm .d-flex .btn {
+        margin-bottom: 0.25rem;
+        margin-left: 0 !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .small-box h3 {
+        font-size: 1.5rem;
+    }
+    
+    .small-box p {
+        font-size: 0.85rem;
+    }
+    
+    .info-box-icon {
+        width: 60px;
+    }
+    
+    .info-box-icon i {
+        font-size: 1.5rem;
+    }
+    
+    .info-box-number {
+        font-size: 1.25rem;
+    }
+    
+    .info-box-text {
+        font-size: 0.8rem;
+    }
+}
+
+/* =============================================
+   PRINT STYLES
+   ============================================= */
+@media print {
+    .btn,
+    .card-tools,
+    .breadcrumb,
+    .alert,
+    .small-box-footer,
+    #filterForm,
+    .dataTables_wrapper .dataTables_length,
+    .dataTables_wrapper .dataTables_filter,
+    .dataTables_wrapper .dataTables_paginate {
+        display: none !important;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .table {
+        font-size: 10px;
+    }
+    
+    .small-box,
+    .info-box {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .img-circle {
+        width: 30px !important;
+        height: 30px !important;
+    }
+}
